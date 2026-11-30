@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:48:42.606Z",
+  "generatedAt": "2026-11-30T00:11:10.253Z",
   "schemaVersion": 2,
   "source": "GDELT DOC 2.0",
   "events": [
@@ -47,47 +47,90 @@
       "id": 1
     },
     {
-      "title": "Airstrikes in Myanmar kill more than 70 people , opposition groups say",
-      "category": "Conflict",
+      "title": "Flood Watch Issued as Heavy Rain Expected in Southland This Week",
+      "category": "Disaster & Logistics",
       "severity": "Medium",
       "date": "2026-11-29",
       "region": "North America",
       "place": "United States",
-      "lat": 39.5,
-      "lng": -96.2,
-      "desc": "4 recent reports on conflict coverage originating from United States.",
+      "lat": 37.94436508138959,
+      "lng": -96.8443650813896,
+      "desc": "6 recent reports on disaster & logistics coverage originating from United States.",
       "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
+        "Shipping",
+        "Commodities",
+        "Insurance"
       ],
-      "count": 4,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
+      "count": 6,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
       "translated": false,
       "lang": null,
       "sources": [
         {
-          "title": "Airstrikes in Myanmar kill more than 70 people , opposition groups say",
-          "url": "https://www.ksbw.com/article/airstrikes-myanmar-killings-opposition-party/74556964",
-          "domain": "ksbw.com"
+          "title": "Flood Watch Issued as Heavy Rain Expected in Southland This Week",
+          "url": "https://mynewsla.com/weather/2026/11/29/flood-watch-issued-as-heavy-rain-expected-in-southland-this-week/",
+          "domain": "mynewsla.com"
         },
         {
-          "title": "Airstrikes in Myanmar kill more than 70 people , opposition groups say",
-          "url": "https://www.4029tv.com/article/airstrikes-myanmar-killings-opposition-party/74556964",
-          "domain": "4029tv.com"
+          "title": "LA Settles Down After Strong Earthquakes Shake Area",
+          "url": "https://mynewsla.com/crime/2026/11/29/la-settles-down-after-strong-earthquakes-shake-area/",
+          "domain": "mynewsla.com"
         },
         {
-          "title": "Zelensky Backs Front - Line Ceasefire as 542 Drones Target Moscow",
-          "url": "https://www.hngn.com/articles/273991/20261129/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm",
-          "domain": "hngn.com"
+          "title": "Flood Watch Issued as Heavy Rain Expected in Southland This Week",
+          "url": "https://mynewsla.com/weather/2026/11/29/flood-watch-issued-as-heavy-rain-expected-in-southland-this-week-3/",
+          "domain": "mynewsla.com"
         },
         {
-          "title": "Iran reportedly used Starlink in war with US",
-          "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-          "domain": "theverge.com"
+          "title": "Flood Watch Issued as Heavy Rain Expected in Southland This Week",
+          "url": "https://mynewsla.com/orange-county/2026/11/29/flood-watch-issued-as-heavy-rain-expected-in-southland-this-week-4/",
+          "domain": "mynewsla.com"
         }
       ],
       "id": 2
+    },
+    {
+      "title": "Record turnout in Spanish elections - Exceeded 78%",
+      "category": "Elections",
+      "severity": "Medium",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 37.5443650813896,
+      "lng": 20.244365081389596,
+      "desc": "4 recent reports on elections coverage originating from Greece.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 4,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Greek",
+      "sources": [
+        {
+          "title": "Record turnout in Spanish elections - Exceeded 78%",
+          "url": "https://www.news247.gr/kosmos/rekor-simmetoxis-stis-ispanikes-ekloges-xeperase-to-78/",
+          "domain": "news247.gr"
+        },
+        {
+          "title": "Elections in Spain: Feijóo leads with 32.2%",
+          "url": "https://pelop.gr/ispania-ekloges-2026-exit-poll-feicho-santseth-2/",
+          "domain": "pelop.gr"
+        },
+        {
+          "title": "Androulakis on the Spanish elections: \"We support Pedro Sánchez and the Spanish Socialists\"",
+          "url": "https://sofokleous10.gr/2026/11/29/%CE%B1%CE%BD%CE%B4%CF%81%CE%BF%CF%85%CE%BB%CE%AC%CE%BA%CE%B7%CF%82-%CE%B3%CE%B9%CE%B1-%CE%B9%CF%83%CF%80%CE%B1%CE%BD%CE%B9%CE%BA%CE%AD%CF%82-%CE%B5%CE%BA%CE%BB%CE%BF%CE%B3%CE%AD%CF%82-%CF%83/",
+          "domain": "sofokleous10.gr"
+        },
+        {
+          "title": "Spain - Elections: Sánchez holds a narrow lead with 10% of votes counted",
+          "url": "https://www.naftemporiki.gr/kosmos/2195930/ispania-ekloges-oriako-provadisma-santseth-sto-10-tis-katametrisis/",
+          "domain": "naftemporiki.gr"
+        }
+      ],
+      "id": 3
     },
     {
       "title": "Kyiv: Restricts journalistic reporting on the impact of Russian airstrikes",
@@ -130,45 +173,45 @@
           "domain": "inewsgr.com"
         }
       ],
-      "id": 3
+      "id": 4
     },
     {
-      "title": "Beshear floats Ossoff as possible new Democratic Senate voice amid Schumer challenge",
+      "title": "Mats Knutson: Deep wounds in the Center Party – Latest news on the 2026 election",
       "category": "Elections",
       "severity": "Medium",
       "date": "2026-11-29",
-      "region": "North America",
-      "place": "United States",
-      "lat": 37.9443650813896,
-      "lng": -99.95563491861041,
-      "desc": "3 recent reports on elections coverage originating from United States.",
+      "region": "Europe",
+      "place": "Sweden",
+      "lat": 58.5443650813896,
+      "lng": 17.044365081389596,
+      "desc": "3 recent reports on elections coverage originating from Sweden.",
       "markets": [
         "Equities",
         "FX",
         "Bonds"
       ],
       "count": 3,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": false,
-      "lang": null,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Swedish",
       "sources": [
         {
-          "title": "Beshear floats Ossoff as possible new Democratic Senate voice amid Schumer challenge",
-          "url": "https://kfdm.com/news/nation-world/andy-beshear-floats-jon-ossoff-as-possible-new-democratic-senate-voice-amid-schumer-challenge-voting-election-progressive-congress-presidential-candidate",
-          "domain": "kfdm.com"
+          "title": "Mats Knutson: Deep wounds in the Center Party – Latest news on the 2026 election",
+          "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=ddf1af5fab4927ed6e97f65e3ee58870",
+          "domain": "svt.se"
         },
         {
-          "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
-          "url": "https://www.4029tv.com/article/frances-election-bar-big-spender-presidency/74556567",
-          "domain": "4029tv.com"
+          "title": "Left Party:  Historical betrayal  – Latest news on the 2026 election",
+          "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=4e515b25fbf00e9db108211061227364",
+          "domain": "svt.se"
         },
         {
-          "title": "Beshear floats Ossoff as possible new Democratic Senate voice amid Schumer challenge",
-          "url": "https://okcfox.com/news/nation-world/andy-beshear-floats-jon-ossoff-as-possible-new-democratic-senate-voice-amid-schumer-challenge-voting-election-progressive-congress-presidential-candidate",
-          "domain": "okcfox.com"
+          "title": "Damberg (S): Damages democracy – Latest news on the 2026 election",
+          "url": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=add90978748f06630a1d9f6d380c1f38",
+          "domain": "svt.se"
         }
       ],
-      "id": 4
+      "id": 5
     },
     {
       "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
@@ -206,83 +249,7 @@
           "domain": "moneycontrol.com"
         }
       ],
-      "id": 5
-    },
-    {
-      "title": "September Net - OPEC+ is considering stabilizing oil production amid market uncertainty and the ongoing repercussions of the war.",
-      "category": "Conflict",
-      "severity": "Medium",
-      "date": "2026-11-29",
-      "region": "Middle East",
-      "place": "Yemen",
-      "lat": 15.6,
-      "lng": 50.2,
-      "desc": "3 recent reports on conflict coverage originating from Yemen.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 3,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "Arabic",
-      "sources": [
-        {
-          "title": "September Net - OPEC+ is considering stabilizing oil production amid market uncertainty and the ongoing repercussions of the war.",
-          "url": "https://26sep.net/index.php/finance/140442-30d6",
-          "domain": "26sep.net"
-        },
-        {
-          "title": "September Net - Sana'a reveals the truth about the proposed solutions to end the war",
-          "url": "https://26sep.net/index.php/local/140443-30d7",
-          "domain": "26sep.net"
-        },
-        {
-          "title": "Breaking News: Airstrikes Target Houthi Positions East of Taiz City",
-          "url": "https://bawabatii.com/news351741.html",
-          "domain": "bawabatii.com"
-        }
-      ],
       "id": 6
-    },
-    {
-      "title": "Corruption and high prices are the key issues in the elections",
-      "category": "Elections",
-      "severity": "Medium",
-      "date": "2026-11-29",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 37.5443650813896,
-      "lng": 20.244365081389596,
-      "desc": "3 recent reports on elections coverage originating from Greece.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 3,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Corruption and high prices are the key issues in the elections",
-          "url": "https://www.capital.gr/politiki/4032653/diafthora-kai-akribeia-ta-metopa-ton-eklogon/",
-          "domain": "capital.gr"
-        },
-        {
-          "title": "Crucial elections in Spain with an eye on the far right",
-          "url": "https://www.euro2day.gr/news/world/article/2382415/krisimes-kalpes-sthn-ispania-me-to-vlemma-sthn-akr.html",
-          "domain": "euro2day.gr"
-        },
-        {
-          "title": "The surprise of the next election: Political uncertainty as a consequence of \"scandals\"",
-          "url": "https://www.voria.gr/article/i-ekplixi-tis-epomenis-kalpis-politiki-abebaiotita-os-apotoko-ton-skandalon",
-          "domain": "voria.gr"
-        }
-      ],
-      "id": 7
     },
     {
       "title": "Earthquake shakes Watson Lake , Yukon",
@@ -320,7 +287,7 @@
           "domain": "therecord.com"
         }
       ],
-      "id": 8
+      "id": 7
     },
     {
       "title": "72 % of Americans 55 and Older Answered a Basic Inflation Question Correctly , Unchanged Since 2021 . Among Adults Under 35 , It Rose From 3",
@@ -358,10 +325,109 @@
           "domain": "fortune.com"
         }
       ],
+      "id": 8
+    },
+    {
+      "title": "Spanish elections, exit polls: The Popular Party wins, absolute majority with Vox. Sánchez defeated",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Italy",
+      "lat": 40.3443650813896,
+      "lng": 11.044365081389595,
+      "desc": "2 recent reports on elections coverage originating from Italy.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Italian",
+      "sources": [
+        {
+          "title": "Spanish elections, exit polls: The Popular Party wins, absolute majority with Vox. Sánchez defeated",
+          "url": "https://www.valledaostaglocal.it/2026/11/29/leggi-notizia/argomenti/ultimora/articolo/elezioni-spagna-exit-poll-popolari-vincono-maggioranza-assoluta-con-vox-sanchez-battuto.html",
+          "domain": "valledaostaglocal.it"
+        },
+        {
+          "title": "The primary election ordeal. Rumors about Conte withdrawing (but Schlein “holds firm”)",
+          "url": "https://roma.corriere.it/notizie/politica/26_novembre_29/il-tormento-primarie-voci-su-conte-che-si-sfila-ma-schlein-resiste-c59b9093-4550-4ff5-bb0c-58fc73eacxlk.shtml",
+          "domain": "roma.corriere.it"
+        }
+      ],
       "id": 9
     },
     {
-      "title": "Impersonated voters, the fastest town, or the Civil Guard looking for polling station members: anecdotes from the November 29 elections",
+      "title": "Elections in Spain: The PP is leading, and the right is approaching an absolute majority",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Argentina",
+      "lat": -39.9556349186104,
+      "lng": -65.1556349186104,
+      "desc": "2 recent reports on elections coverage originating from Argentina.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Elections in Spain: The PP is leading, and the right is approaching an absolute majority",
+          "url": "https://www.elsol.com.ar/el-mundo/elecciones-en-espana-termino-la-votacion-y-comenzo-el-conteo/",
+          "domain": "elsol.com.ar"
+        },
+        {
+          "title": "Polling stations close in Spain with record turnout: According to the first exit polls, the Partido Popular would win the elections, but would need Vox to govern.",
+          "url": "https://www.contextotucuman.com/nota/429762/cierran-las-urnas-en-espana-con-participacion-record-segun-los-primeros-boca-de-urna-el-partido-popular-ganaria-las-elecciones-pero-necesitaria-de-vox-para-gobernar.html",
+          "domain": "contextotucuman.com"
+        }
+      ],
+      "id": 10
+    },
+    {
+      "title": "Elections in Spain: Who will win the presidency? – Telemundo Chicago",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "North America",
+      "place": "United States",
+      "lat": 37.9443650813896,
+      "lng": -99.95563491861041,
+      "desc": "2 recent reports on elections coverage originating from United States.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Elections in Spain: Who will win the presidency? – Telemundo Chicago",
+          "url": "https://www.telemundochicago.com/noticias/mundo/elecciones-presidenciales-espana-votos-ganador/2671603/",
+          "domain": "telemundochicago.com"
+        },
+        {
+          "title": "County certifies election results : Local turnout just shy of 2022",
+          "url": "https://chinookobserver.com/2026/11/29/county-certifies-election-results-local-turnout-just-shy-of-2022/",
+          "domain": "chinookobserver.com"
+        }
+      ],
+      "id": 11
+    },
+    {
+      "title": "The results of the November 29 elections, municipality by municipality",
       "category": "Elections",
       "severity": "Low",
       "date": "2026-11-29",
@@ -376,25 +442,190 @@
         "Bonds"
       ],
       "count": 2,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
       "translated": true,
       "lang": "Spanish",
       "sources": [
         {
-          "title": "Impersonated voters, the fastest town, or the Civil Guard looking for polling station members: anecdotes from the November 29 elections",
-          "url": "https://www.elconfidencial.com/espana/2026-11-29/1qrt-anecdotas-elecciones-29n-voto-suplantado-romper-papeleta-pueblo-rapido_4475074/",
-          "domain": "elconfidencial.com"
+          "title": "The results of the November 29 elections, municipality by municipality",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b09b6c3fdddff4f258b45af.html",
+          "domain": "elmundo.es"
         },
         {
-          "title": "The government launches an app to follow election results live and simulate possible coalitions",
-          "url": "https://diariodeavisos.elespanol.com/2026/11/gobiern-lanza-app-elecciones/",
-          "domain": "diariodeavisos.elespanol.com"
+          "title": "LIVE : Right - wing bloc on track for absolute majority in Spanish election",
+          "url": "https://www.thelocal.es/20261129/live-spain-awaits-results-of-general-election-vote",
+          "domain": "thelocal.es"
         }
       ],
-      "id": 10
+      "id": 12
     },
     {
-      "title": "Great Patriotic War veteran Vyacheslav Gavrilov passed away in Sakhalin at the age of 100.",
+      "title": "Chicago on the Rhine: When Cologne was the crime capital",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 51.2,
+      "lng": 12.600000000000001,
+      "desc": "2 recent reports on conflict coverage originating from Germany.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Chicago on the Rhine: When Cologne was the crime capital",
+          "url": "http://www.fnp.de/deutschland/chicago-am-rhein-als-koeln-die-verbrechenshauptstadt-war-zr-94613787.html",
+          "domain": "fnp.de"
+        },
+        {
+          "title": "Ukraine – Live ticker on the war: +++ 9:44 a.m. Mayor: Russian intelligence services offered $250 for provocative graffiti on Warsaw monuments +++",
+          "url": "https://www.n-tv.de/politik/21-44-Buergermeister-Russischer-Geheimdienst-bot-250-Dollar-fuer-provokante-Graffiti-an-Warschauer-Denkmaelern-id30859357.html",
+          "domain": "n-tv.de"
+        }
+      ],
+      "id": 13
+    },
+    {
+      "title": "The PRI will seek international observers for the 2027 election",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "North America",
+      "place": "Mexico",
+      "lat": 22.044365081389596,
+      "lng": -104.1556349186104,
+      "desc": "2 recent reports on elections coverage originating from Mexico.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "The PRI will seek international observers for the 2027 election",
+          "url": "https://puentelibre.mx/nacional/buscara-pri-observadores-internacionales-para-eleccion-de-2027/",
+          "domain": "puentelibre.mx"
+        },
+        {
+          "title": "PP leads PSOE in Spanish elections, according to poll; Vox emerges as the third-strongest party – Periódico Zócalo",
+          "url": "https://www.zocalo.com.mx/pp-aventaja-al-psoe-en-elecciones-de-espana-segun-sondeo-vox-se-perfila-como-tercera-fuerza/",
+          "domain": "zocalo.com.mx"
+        }
+      ],
+      "id": 14
+    },
+    {
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "category": "Energy",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "North America",
+      "place": "United States",
+      "lat": 41.0556349186104,
+      "lng": -99.95563491861041,
+      "desc": "2 recent reports on energy coverage originating from United States.",
+      "markets": [
+        "Oil",
+        "Natural Gas",
+        "Energy"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+          "url": "http://www.stardem.com/ap/nation/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_51072276-39c3-53ea-ab9f-e6c68fbfaab4.html",
+          "domain": "stardem.com"
+        },
+        {
+          "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+          "url": "http://www.sitkasentinel.com/stories/major-opecplus-members-end-meeting-without-disclosing-2027-production-targets,189676",
+          "domain": "sitkasentinel.com"
+        }
+      ],
+      "id": 15
+    },
+    {
+      "title": "[REVIEW] The Last Game – World War II on the soccer field, Netflix style",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "North America",
+      "place": "United States",
+      "lat": 39.5,
+      "lng": -96.2,
+      "desc": "2 recent reports on conflict coverage originating from United States.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Hungarian",
+      "sources": [
+        {
+          "title": "[REVIEW] The Last Game – World War II on the soccer field, Netflix style",
+          "url": "https://hu.ign.com/az-utolso-merkozes/115250/kritika-az-utolso-merkozes-masodik-vilaghaboru-a-focipalyan-netflix-modra",
+          "domain": "hu.ign.com"
+        },
+        {
+          "title": "Airstrikes in Myanmar kill more than 70 people , opposition groups say",
+          "url": "https://www.adn.com/nation-world/2026/11/29/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/",
+          "domain": "adn.com"
+        }
+      ],
+      "id": 16
+    },
+    {
+      "title": "Snap parliamentary elections: Forecasts: Right-wing opposition wins new elections in Spain",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 49.6443650813896,
+      "lng": 8.844365081389595,
+      "desc": "2 recent reports on elections coverage originating from Germany.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Snap parliamentary elections: Forecasts: Right-wing opposition wins new elections in Spain",
+          "url": "https://www.moz.de/nachrichten/politik/vorgezogene-parlamentswahl-prognosen-rechte-opposition-gewinnt-neuwahl-in-spanien-79797198.html",
+          "domain": "moz.de"
+        },
+        {
+          "title": "Forecasts: Right-wing opposition wins new elections in Spain",
+          "url": "http://www.fnp.de/politik/prognosen-rechte-opposition-gewinnt-neuwahl-in-spanien-zr-94613022.html",
+          "domain": "fnp.de"
+        }
+      ],
+      "id": 17
+    },
+    {
+      "title": "Lavrov stated that Europe is preparing for a war with Russia in 3–5 years",
       "category": "Conflict",
       "severity": "Low",
       "date": "2026-11-29",
@@ -409,22 +640,55 @@
         "Gold"
       ],
       "count": 2,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
       "translated": true,
       "lang": "Russian",
       "sources": [
         {
-          "title": "Great Patriotic War veteran Vyacheslav Gavrilov passed away in Sakhalin at the age of 100.",
-          "url": "https://www.vesti.ru/ns/na-sakhaline-skonchalsya-veteran-vov-vyacheslav-gavrilov-emu-bylo-100-let",
+          "title": "Lavrov stated that Europe is preparing for a war with Russia in 3–5 years",
+          "url": "https://www.vesti.ru/ns/lavrov-zayavil-chto-evropa-gotovitsya-k-vojne-s-rossiej-cherez-3-5-let",
           "domain": "vesti.ru"
         },
         {
-          "title": "In a country at war, there was talk of a government of national unity.",
-          "url": "https://www.mk.ru/politics/2026/11/29/v-voyuyushhey-strane-zagovorili-o-pravitelstve-nacionalnogo-edinstva.html",
-          "domain": "mk.ru"
+          "title": "This is madness: Lavrov comments on Rutte's remarks about NATO preparing for war",
+          "url": "https://www.vesti.ru/ns/ehto-bezumie-lavrov-prokommentiroval-slova-ryutte-o-podgotovke-nato-k-vojne",
+          "domain": "vesti.ru"
         }
       ],
-      "id": 11
+      "id": 18
+    },
+    {
+      "title": "We have never faced so many threats: Antoine Izambard explains on M6 that intelligence services fear a third round of unrest in the streets ",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "France",
+      "lat": 45.0443650813896,
+      "lng": 0.6443650813895951,
+      "desc": "2 recent reports on elections coverage originating from France.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "French",
+      "sources": [
+        {
+          "title": "We have never faced so many threats: Antoine Izambard explains on M6 that intelligence services fear a third round of unrest in the streets after the presidential election.",
+          "url": "https://www.rtl.fr/actu/debats-societe/on-n-a-jamais-eu-autant-de-menaces-antoine-izambard-explique-sur-m6-que-les-renseignements-redoutent-un-troisieme-tour-dans-la-rue-apres-la-presidentielle-7900701722",
+          "domain": "rtl.fr"
+        },
+        {
+          "title": "We have to go all the way: Teddy Riner assures that he will not withdraw from the presidential race",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/il-faut-aller-au-bout-teddy-riner-assure-qu-il-ne-se-retirera-pas-de-la-course-a-la-presidentielle_AD-202611290418.html",
+          "domain": "bfmtv.com"
+        }
+      ],
+      "id": 19
     },
     {
       "title": "Misuse of Starlink – in Iran's war with the US | News of Ukraine",
@@ -457,7 +721,7 @@
           "domain": "war.obozrevatel.com"
         }
       ],
-      "id": 12
+      "id": 20
     },
     {
       "title": "Petrol - Diesel Price Today: Crude oil is cheaper! Has your pocket been relieved? Find out what the price of petrol and diesel is in your ci",
@@ -490,40 +754,7 @@
           "domain": "business-standard.com"
         }
       ],
-      "id": 13
-    },
-    {
-      "title": "Magnitude 5 earthquake shakes Los Angeles",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "North America",
-      "place": "United States",
-      "lat": 37.94436508138959,
-      "lng": -96.8443650813896,
-      "desc": "2 recent reports on disaster & logistics coverage originating from United States.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Magnitude 5 earthquake shakes Los Angeles",
-          "url": "http://www.sandiegosun.com/news/279472302/magnitude-5-earthquake-shakes-los-angeles",
-          "domain": "sandiegosun.com"
-        },
-        {
-          "title": "5 . 0 earthquake near Manhattan Beach rattles Southern California",
-          "url": "https://www.nbcbayarea.com/news/california/manhattan-beach-magnitude-5-earthquake-southern-california-lax/4182934/",
-          "domain": "nbcbayarea.com"
-        }
-      ],
-      "id": 14
+      "id": 21
     },
     {
       "title": "Bosnian author Faruk Šehić discussed war literature in Kahramanmaraş",
@@ -556,7 +787,7 @@
           "domain": "haberler.com"
         }
       ],
-      "id": 15
+      "id": 22
     },
     {
       "title": "China responds to Taiwan election with new call for  reunification  ",
@@ -589,7 +820,7 @@
           "domain": "asiaone.com"
         }
       ],
-      "id": 16
+      "id": 23
     },
     {
       "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
@@ -622,7 +853,7 @@
           "domain": "asiaone.com"
         }
       ],
-      "id": 17
+      "id": 24
     },
     {
       "title": "Houston Dynamo 3 - 2 San Jose Earthquakes, Foster scores, Lucas-Harte scores",
@@ -655,73 +886,7 @@
           "domain": "wenxuecity.com"
         }
       ],
-      "id": 18
-    },
-    {
-      "title": "Magnitude 5.0 earthquake shakes Southern California; no major damage reported – Tabasco News",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-11-28",
-      "region": "North America",
-      "place": "Mexico",
-      "lat": 22.044365081389596,
-      "lng": -101.04436508138959,
-      "desc": "2 recent reports on disaster & logistics coverage originating from Mexico.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-11-29T00:36:55.524Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Magnitude 5.0 earthquake shakes Southern California; no major damage reported – Tabasco News",
-          "url": "https://novedadesdetabasco.com.mx/2026/11/28/sismo-de-magnitud-5-0-sacude-el-sur-de-california-no-reportan-danos-importantes/",
-          "domain": "novedadesdetabasco.com.mx"
-        },
-        {
-          "title": "Magnitude 5.0 earthquake shakes LA and Southern California",
-          "url": "https://diario.mx/estados-unidos/2026/nov/28/sacude-sismo-de-magnitud-50-a-la-y-al-sur-de-california-1150785.html",
-          "domain": "diario.mx"
-        }
-      ],
-      "id": 19
-    },
-    {
-      "title": "Mudavadi : Stop interfering with IEBC , prepare for 2027 elections",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Africa",
-      "place": "Kenya",
-      "lat": -1.5756349186104046,
-      "lng": 36.3443650813896,
-      "desc": "2 recent reports on elections coverage originating from Kenya.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-11-29T00:36:55.524Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Mudavadi : Stop interfering with IEBC , prepare for 2027 elections",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001563278/mudavadi-stop-interfering-with-iebc-prepare-for-2027-elections",
-          "domain": "standardmedia.co.ke"
-        },
-        {
-          "title": "Livestreaming vs transmission : Why 2027 election debate is confusing",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001563261/livestreaming-vs-transmission-why-2027-election-debate-is-confusing",
-          "domain": "standardmedia.co.ke"
-        }
-      ],
-      "id": 20
+      "id": 25
     },
     {
       "title": "United States. Magnitude 5 earthquake in Los Angeles: An airplane forced to abort its landing at the airport",
@@ -754,7 +919,7 @@
           "domain": "bienpublic.com"
         }
       ],
-      "id": 21
+      "id": 26
     },
     {
       "title": "A Burmese army airstrike kills 21 people who were preparing for a wedding",
@@ -787,7 +952,7 @@
           "domain": "elnortedecastilla.es"
         }
       ],
-      "id": 22
+      "id": 27
     },
     {
       "title": "UK government department confirms it was hit by cyberattack",
@@ -820,73 +985,539 @@
           "domain": "breitbart.com"
         }
       ],
-      "id": 23
+      "id": 28
     },
     {
-      "title": "Taiwan votes in local elections as China sends warplanes",
+      "title": "Fixed-term deposit in dollars: How much does $10,000 earn in 30 days, and why does it lose out to U.S. inflation?",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Argentina",
+      "lat": -36.8443650813896,
+      "lng": -62.0443650813896,
+      "desc": "1 recent report on monetary policy coverage originating from Argentina.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Fixed-term deposit in dollars: How much does $10,000 earn in 30 days, and why does it lose out to U.S. inflation?",
+          "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-rinde-us10000-30-dias-y-que-pierde-contra-la-inflacion-eeuu-n6350089",
+          "domain": "ambito.com"
+        }
+      ],
+      "id": 29
+    },
+    {
+      "title": "At least 90 aftershocks have shaken Los Angeles following a magnitude 5.0 earthquake. 0 – Zócalo Newspaper",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "North America",
+      "place": "Mexico",
+      "lat": 22.044365081389596,
+      "lng": -101.04436508138959,
+      "desc": "1 recent report on disaster & logistics coverage originating from Mexico.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "At least 90 aftershocks have shaken Los Angeles following a magnitude 5.0 earthquake. 0 – Zócalo Newspaper",
+          "url": "https://www.zocalo.com.mx/al-menos-90-replicas-han-sacudido-los-angeles-tras-sismo-de-magnitud-5-0/",
+          "domain": "zocalo.com.mx"
+        }
+      ],
+      "id": 30
+    },
+    {
+      "title": "Next meeting not until June?: OPEC+ fails to reach agreement on production levels for 2027",
+      "category": "Energy",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 52.755634918610404,
+      "lng": 8.844365081389595,
+      "desc": "1 recent report on energy coverage originating from Germany.",
+      "markets": [
+        "Oil",
+        "Natural Gas",
+        "Energy"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Next meeting not until June?: OPEC+ fails to reach agreement on production levels for 2027",
+          "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html",
+          "domain": "n-tv.de"
+        }
+      ],
+      "id": 31
+    },
+    {
+      "title": "Spain – Election: Right-wing bloc on the verge of an absolute majority",
       "category": "Elections",
       "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Asia-Pacific",
-      "place": "Malaysia",
-      "lat": 2.6443650813895956,
-      "lng": 100.4243650813896,
-      "desc": "2 recent reports on elections coverage originating from Malaysia.",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Austria",
+      "lat": 45.9443650813896,
+      "lng": 13.044365081389595,
+      "desc": "1 recent report on elections coverage originating from Austria.",
       "markets": [
         "Equities",
         "FX",
         "Bonds"
       ],
-      "count": 2,
-      "fetchedAt": "2026-11-28T10:24:38.576Z",
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Spain – Election: Right-wing bloc on the verge of an absolute majority",
+          "url": "https://orf.at/stories/3449620/",
+          "domain": "orf.at"
+        }
+      ],
+      "id": 32
+    },
+    {
+      "title": "Gambia Dec 5 Presidential Election : Candidates , Issues and Marble ‑ Ballot System",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Africa",
+      "place": "Kenya",
+      "lat": -1.5756349186104046,
+      "lng": 36.3443650813896,
+      "desc": "1 recent report on elections coverage originating from Kenya.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
       "translated": false,
       "lang": null,
       "sources": [
         {
-          "title": "Taiwan votes in local elections as China sends warplanes",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/taiwan-votes-in-local-elections-as-china-sends-warplanes",
-          "domain": "freemalaysiatoday.com"
-        },
-        {
-          "title": "Questions arise over whether Ye Zhi Peng resigned from his position as a city councilor to run for election. Lin Tianshun: The law does not require city councilors to resign in order to run for election | Southern Malaysia | Local",
-          "url": "https://www.orientaldaily.com.my/news/south/2026/11/28/866491",
-          "domain": "orientaldaily.com.my"
+          "title": "Gambia Dec 5 Presidential Election : Candidates , Issues and Marble ‑ Ballot System",
+          "url": "https://kenya-today.com/report-gambias-dec-5-presidential-election-candidates-issues-and-marbleballot-system-35274/",
+          "domain": "kenya-today.com"
         }
       ],
-      "id": 24
+      "id": 33
     },
     {
-      "title": "Ukraine, De Luca pulls no punches with Zelensky: “You are not allowed to prolong the war”",
+      "title": "Election Day in Spain: RTVE poll shows the Partido Popular winning an absolute majority with Vox",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Chile",
+      "lat": -37.255634918610404,
+      "lng": -73.05563491861041,
+      "desc": "1 recent report on elections coverage originating from Chile.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Election Day in Spain: RTVE poll shows the Partido Popular winning an absolute majority with Vox",
+          "url": "https://www.df.cl/jornada-electoral-en-espana-sondeos-dan-como-ganador-al-partido-popular",
+          "domain": "df.cl"
+        }
+      ],
+      "id": 34
+    },
+    {
+      "title": "September Net - Sana'a reveals the truth about the proposed solutions to end the war",
       "category": "Conflict",
       "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Europe",
-      "place": "Italy",
-      "lat": 41.9,
-      "lng": 14.8,
-      "desc": "2 recent reports on conflict coverage originating from Italy.",
+      "date": "2026-11-29",
+      "region": "Middle East",
+      "place": "Yemen",
+      "lat": 15.6,
+      "lng": 50.2,
+      "desc": "1 recent report on conflict coverage originating from Yemen.",
       "markets": [
         "Defense",
         "Oil",
         "Gold"
       ],
-      "count": 2,
-      "fetchedAt": "2026-11-28T10:24:38.576Z",
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
       "translated": true,
-      "lang": "Italian",
+      "lang": "Arabic",
       "sources": [
         {
-          "title": "Ukraine, De Luca pulls no punches with Zelensky: “You are not allowed to prolong the war”",
-          "url": "https://www.baritalianews.it/152447/2026/11/28/ucraina-de-luca-senza-mezzi-termini-contro-zelensky-non-ti-e-consentito-estendere-la-guerra/",
-          "domain": "baritalianews.it"
-        },
-        {
-          "title": "Luca Rampini, De Gennaro's most loyal police officer: \"We faced a war together. In his last text message, he wrote to me: “I don't understand what they want from me.”",
-          "url": "https://www.corriere.it/cronache/26_novembre_28/luca-rampini-de-gennaro-intervista-8b04b2e2-591f-435e-b73d-8d61181c1xlk.shtml",
-          "domain": "corriere.it"
+          "title": "September Net - Sana'a reveals the truth about the proposed solutions to end the war",
+          "url": "https://26sep.net/index.php/spotlight/140443-30d7",
+          "domain": "26sep.net"
         }
       ],
-      "id": 25
+      "id": 35
+    },
+    {
+      "title": "Media distortions about inflation surge to a new record high",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 40.6556349186104,
+      "lng": 23.355634918610406,
+      "desc": "1 recent report on monetary policy coverage originating from Greece.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Media distortions about inflation surge to a new record high",
+          "url": "http://www.greekherald.com/news/279473770/media-distortions-about-inflation-surge-to-a-new-record-high",
+          "domain": "greekherald.com"
+        }
+      ],
+      "id": 36
+    },
+    {
+      "title": "Pierre-Alain Schnegg does not rule out an election outside the party ticket",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Switzerland",
+      "lat": 45.244365081389596,
+      "lng": 6.644365081389594,
+      "desc": "1 recent report on elections coverage originating from Switzerland.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "French",
+      "sources": [
+        {
+          "title": "Pierre-Alain Schnegg does not rule out an election outside the party ticket",
+          "url": "https://www.tdg.ch/pierre-alain-schnegg-ne-ferme-pas-la-porte-a-une-election-hors-ticket-449240357621",
+          "domain": "tdg.ch"
+        }
+      ],
+      "id": 37
+    },
+    {
+      "title": "Eight and a half years in power may come to an end. According to polls, the Spanish Socialists lost the election",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Czech Republic",
+      "lat": 48.244365081389596,
+      "lng": 13.944365081389595,
+      "desc": "1 recent report on elections coverage originating from Czech Republic.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Czech",
+      "sources": [
+        {
+          "title": "Eight and a half years in power may come to an end. According to polls, the Spanish Socialists lost the election",
+          "url": "https://www.e15.cz/zahranicni/osm-a-pul-roku-u-moci-muze-skoncit-spanelsti-socialiste-podle-pruzkumu-prohrali-volby-1437679",
+          "domain": "e15.cz"
+        }
+      ],
+      "id": 38
+    },
+    {
+      "title": "German Victory in World War II - Blog",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 35.9,
+      "lng": 106.4,
+      "desc": "1 recent report on conflict coverage originating from China.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "German Victory in World War II - Blog",
+          "url": "https://blog.wenxuecity.com/myblog/27294/202611/22928.html",
+          "domain": "blog.wenxuecity.com"
+        }
+      ],
+      "id": 39
+    },
+    {
+      "title": "Political earthquake in Spain. According to polls, the right will come to power!",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Poland",
+      "lat": 50.3443650813896,
+      "lng": 20.655634918610406,
+      "desc": "1 recent report on disaster & logistics coverage originating from Poland.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Polish",
+      "sources": [
+        {
+          "title": "Political earthquake in Spain. According to polls, the right will come to power!",
+          "url": "https://niezalezna.pl/swiat/polityczne-trzesienie-ziemi-w-hiszpanii-wedlug-sondazy-prawica-dojdzie-do-wladzy/585258",
+          "domain": "niezalezna.pl"
+        }
+      ],
+      "id": 40
+    },
+    {
+      "title": "Inflation likely hit 7 . 6 % in November",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Asia-Pacific",
+      "place": "Philippines",
+      "lat": 14.455634918610405,
+      "lng": 123.3556349186104,
+      "desc": "1 recent report on monetary policy coverage originating from Philippines.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Inflation likely hit 7 . 6 % in November",
+          "url": "https://www.manilatimes.net/2026/11/30/business/top-business/inflation-likely-hit-76-in-november/2479674",
+          "domain": "manilatimes.net"
+        }
+      ],
+      "id": 41
+    },
+    {
+      "title": "Child disappears after being swept away by flash flood in São Paulo",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Brazil",
+      "lat": -15.755634918610404,
+      "lng": -50.3443650813896,
+      "desc": "1 recent report on disaster & logistics coverage originating from Brazil.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Portuguese",
+      "sources": [
+        {
+          "title": "Child disappears after being swept away by flash flood in São Paulo",
+          "url": "https://www.jaenoticia.com.br/noticias/2026/11/29/153893-crianca-desaparece-apos-ser-arrastada-por-enxurrada-em-sp",
+          "domain": "jaenoticia.com.br"
+        }
+      ],
+      "id": 42
+    },
+    {
+      "title": "Initial results of the Spanish elections: The center-right leads, with the far-right on the verge of entering the government.",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Middle East",
+      "place": "Iran",
+      "lat": 30.844365081389594,
+      "lng": 52.144365081389594,
+      "desc": "1 recent report on elections coverage originating from Iran.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Persian",
+      "sources": [
+        {
+          "title": "Initial results of the Spanish elections: The center-right leads, with the far-right on the verge of entering the government.",
+          "url": "https://www.radiofarda.com/a/right-far-right-on-cusp-of-majority-in-spain-vote/33908000.html",
+          "domain": "radiofarda.com"
+        }
+      ],
+      "id": 43
+    },
+    {
+      "title": "Gang war in La Gloria: New shootings and a major case with four fugitives",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Argentina",
+      "lat": -38.4,
+      "lng": -61.4,
+      "desc": "1 recent report on conflict coverage originating from Argentina.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Gang war in La Gloria: New shootings and a major case with four fugitives",
+          "url": "https://www.elsol.com.ar/policiales/guerra-de-bandas-en-el-la-gloria-nuevos-tiroteos-y-una-megacausa-con-cuatro-profugos/",
+          "domain": "elsol.com.ar"
+        }
+      ],
+      "id": 44
+    },
+    {
+      "title": "50 percent of votes counted in Spanish elections: Conservative party in the lead",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Europe",
+      "place": "Denmark",
+      "lat": 54.744365081389596,
+      "lng": 7.944365081389595,
+      "desc": "1 recent report on elections coverage originating from Denmark.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Danish",
+      "sources": [
+        {
+          "title": "50 percent of votes counted in Spanish elections: Conservative party in the lead",
+          "url": "https://www.kristeligt-dagblad.dk/udland/regeringsparti-ligger-imod-forventning-i-front-efter-spansk-valg",
+          "domain": "kristeligt-dagblad.dk"
+        }
+      ],
+      "id": 45
+    },
+    {
+      "title": "The historian of MAGA, Trump's counter-revolution, doesn't end with the midterm election defeat.",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Asia-Pacific",
+      "place": "South Korea",
+      "lat": 34.3443650813896,
+      "lng": 126.24436508138959,
+      "desc": "1 recent report on elections coverage originating from South Korea.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Korean",
+      "sources": [
+        {
+          "title": "The historian of MAGA, Trump's counter-revolution, doesn't end with the midterm election defeat.",
+          "url": "https://www.hani.co.kr/arti/international/america/1289666.html",
+          "domain": "hani.co.kr"
+        }
+      ],
+      "id": 46
+    },
+    {
+      "title": "The right could win a majority in Spain's general election",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-11-29",
+      "region": "Latin America",
+      "place": "Cuba",
+      "lat": 19.944365081389595,
+      "lng": -79.3556349186104,
+      "desc": "1 recent report on elections coverage originating from Cuba.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-11-30T00:11:10.253Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "The right could win a majority in Spain's general election",
+          "url": "https://www.martinoticias.com/a/la-derecha-podr%C3%ADa-lograr-la-mayor%C3%ADa-en-las-elecciones-generales-de-espa%C3%B1a-seg%C3%BAn-sondeos/485268.html",
+          "domain": "martinoticias.com"
+        }
+      ],
+      "id": 47
     },
     {
       "title": "Zelensky wants a ceasefire on the front line. A major concession under pressure or a wait-and-see tactic during a harsh winter? Consequences",
@@ -914,7 +1545,7 @@
           "domain": "adevarul.ro"
         }
       ],
-      "id": 26
+      "id": 48
     },
     {
       "title": "New Central Bank rules reduce credit card revolving limits",
@@ -942,7 +1573,7 @@
           "domain": "regiaonoroeste.com"
         }
       ],
-      "id": 27
+      "id": 49
     },
     {
       "title": "Earthquakes in Tolima today: Three shallow earthquakes shake Chaparral, Colombia",
@@ -970,7 +1601,7 @@
           "domain": "pulzo.com"
         }
       ],
-      "id": 28
+      "id": 50
     },
     {
       "title": "OPEC+ intends to keep oil production at an unchanged level",
@@ -998,7 +1629,7 @@
           "domain": "wnp.pl"
         }
       ],
-      "id": 29
+      "id": 51
     },
     {
       "title": "The stage for the 2028 elections in MP is being set right now. The BJP is fielding 500 service ambassadors, while the Congress has relieved ",
@@ -1026,7 +1657,7 @@
           "domain": "navbharattimes.indiatimes.com"
         }
       ],
-      "id": 30
+      "id": 52
     },
     {
       "title": "Flagstaff Leaders Push for Flood Control Project",
@@ -1054,35 +1685,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 31
-    },
-    {
-      "title": "Spanish elections. The broad coalition against the right-wing government: Italian politics is also at stake in Madrid",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Europe",
-      "place": "Italy",
-      "lat": 40.3443650813896,
-      "lng": 11.044365081389595,
-      "desc": "1 recent report on elections coverage originating from Italy.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "Italian",
-      "sources": [
-        {
-          "title": "Spanish elections. The broad coalition against the right-wing government: Italian politics is also at stake in Madrid",
-          "url": "https://www.ilmessaggero.it:443/politica/elezioni_spagna_meloni_schlein_sanchez_abascal-9919372.html",
-          "domain": "ilmessaggero.it"
-        }
-      ],
-      "id": 32
+      "id": 53
     },
     {
       "title": "Ahead of the 2027 Extraordinary Congress, PSSI Establishes an Election Committee and an Appeals Committee: Okezone Bola",
@@ -1110,35 +1713,7 @@
           "domain": "bola.okezone.com"
         }
       ],
-      "id": 33
-    },
-    {
-      "title": "Historic record: Voter turnout in Spain's general election soars by five points compared to 2023, reaching 46% of registered voters",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Latin America",
-      "place": "Argentina",
-      "lat": -39.9556349186104,
-      "lng": -65.1556349186104,
-      "desc": "1 recent report on elections coverage originating from Argentina.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Historic record: Voter turnout in Spain's general election soars by five points compared to 2023, reaching 46% of registered voters",
-          "url": "https://misionesonline.net/2026/11/29/record-historico-la-participacion-de-las-elecciones-generales-en-espana-se-dispara-cinco-puntos-respecto-a-2023-y-alcanza-el-46-del-padron/",
-          "domain": "misionesonline.net"
-        }
-      ],
-      "id": 34
+      "id": 54
     },
     {
       "title": "The Democratic Progressive Party (DPP) has seen a significant increase in the number of county and city mayoral seats. Does this indicate a ",
@@ -1166,91 +1741,7 @@
           "domain": "voachinese.com"
         }
       ],
-      "id": 35
-    },
-    {
-      "title": "Spanish general elections see historic turnout",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Latin America",
-      "place": "Chile",
-      "lat": -37.255634918610404,
-      "lng": -73.05563491861041,
-      "desc": "1 recent report on elections coverage originating from Chile.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Spanish general elections see historic turnout",
-          "url": "https://www.latercera.com/mundo/noticia/elecciones-generales-espanolas-registran-una-historica-participacion/",
-          "domain": "latercera.com"
-        }
-      ],
-      "id": 36
-    },
-    {
-      "title": "Musk furious: Iran used Starlink in the war against the United States",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 51.2,
-      "lng": 12.600000000000001,
-      "desc": "1 recent report on conflict coverage originating from Germany.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "Musk furious: Iran used Starlink in the war against the United States",
-          "url": "https://www.mopo.de/news/politik-wirtschaft/musk-ausser-sich-vor-wut-iran-nutzte-starlink-im-krieg-gegen-usa/5110586",
-          "domain": "mopo.de"
-        }
-      ],
-      "id": 37
-    },
-    {
-      "title": "The wounds of war have not healed, and history must not be forgotten. People from China, South Korea, and Japan urge Japan to face its respo",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 35.9,
-      "lng": 106.4,
-      "desc": "1 recent report on conflict coverage originating from China.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T17:48:42.606Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "The wounds of war have not healed, and history must not be forgotten. People from China, South Korea, and Japan urge Japan to face its responsibility for biological and chemical warfare.",
-          "url": "https://news.qq.com/rain/a/20261129A0C95W00",
-          "domain": "news.qq.com"
-        }
-      ],
-      "id": 38
+      "id": 55
     },
     {
       "title": "Notes from Central Taiwan : US tariff uncertainty could push Taiwanese firms to diversify production",
@@ -1278,7 +1769,7 @@
           "domain": "taipeitimes.com"
         }
       ],
-      "id": 39
+      "id": 56
     },
     {
       "title": "Earthquake in Los Angeles: Plane forced to abort landing at LAX",
@@ -1306,7 +1797,7 @@
           "domain": "kreisbote.de"
         }
       ],
-      "id": 40
+      "id": 57
     },
     {
       "title": "The real risk facing Victoria coalition government",
@@ -1334,7 +1825,7 @@
           "domain": "inverelltimes.com.au"
         }
       ],
-      "id": 41
+      "id": 58
     },
     {
       "title": "Index - Foreign News - Sándor Jászberényi: Israel after the elections, business as usual",
@@ -1362,7 +1853,7 @@
           "domain": "index.hu"
         }
       ],
-      "id": 42
+      "id": 59
     },
     {
       "title": "Spain: Housing, immigration, the economy and corruption are the topics of the campaign ahead of the parliamentary elections (repeat).",
@@ -1390,7 +1881,7 @@
           "domain": "wnp.pl"
         }
       ],
-      "id": 43
+      "id": 60
     },
     {
       "title": "Zelensky: Ukraine is ready for a ceasefire, but refuses to pay for Russia's war",
@@ -1418,7 +1909,7 @@
           "domain": "dn.pt"
         }
       ],
-      "id": 44
+      "id": 61
     },
     {
       "title": "These four points will help you understand the Spanish elections.",
@@ -1446,7 +1937,7 @@
           "domain": "aljazeera.net"
         }
       ],
-      "id": 45
+      "id": 62
     },
     {
       "title": "Bank of Canada rate hike December 2026 : Mortgage impact",
@@ -1474,7 +1965,7 @@
           "domain": "muskokaregion.com"
         }
       ],
-      "id": 46
+      "id": 63
     },
     {
       "title": "The OPEC+ Seven format ceases to operate due to the fulfillment of all obligations.",
@@ -1502,7 +1993,7 @@
           "domain": "interfax.ru"
         }
       ],
-      "id": 47
+      "id": 64
     },
     {
       "title": "Switzerland relaxes its rules on arms exports: Voters approve the reform by referendum",
@@ -1530,7 +2021,7 @@
           "domain": "lalibre.be"
         }
       ],
-      "id": 48
+      "id": 65
     },
     {
       "title": "Opec+ set to keep oil output unchanged as Iran war , capacity rifts persist",
@@ -1558,7 +2049,7 @@
           "domain": "freemalaysiatoday.com"
         }
       ],
-      "id": 49
+      "id": 66
     },
     {
       "title": "businessline poll : RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
@@ -1586,7 +2077,7 @@
           "domain": "thehindubusinessline.com"
         }
       ],
-      "id": 50
+      "id": 67
     },
     {
       "title": "Ex - Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
@@ -1614,7 +2105,7 @@
           "domain": "stcatharinesstandard.ca"
         }
       ],
-      "id": 51
+      "id": 68
     },
     {
       "title": "War in Ukraine. More than a thousand Ukrainian drones intercepted by Moscow for the second night in a row",
@@ -1642,7 +2133,7 @@
           "domain": "dna.fr"
         }
       ],
-      "id": 52
+      "id": 69
     },
     {
       "title": "They raised prices on us , got the tariff money back , and now some are handing themselves bonuses . What a deal . ",
@@ -1670,7 +2161,7 @@
           "domain": "investmentwatchblog.com"
         }
       ],
-      "id": 53
+      "id": 70
     },
     {
       "title": "The armed forces of Dak Lak Province actively assist people during floods",
@@ -1698,7 +2189,7 @@
           "domain": "baomoi.com"
         }
       ],
-      "id": 54
+      "id": 71
     },
     {
       "title": "Earthquake , multiple aftershocks rattle Los Angeles",
@@ -1726,7 +2217,7 @@
           "domain": "hurriyetdailynews.com"
         }
       ],
-      "id": 55
+      "id": 72
     },
     {
       "title": "Imported coal prices in Malatya have reached 20,000 Turkish lira: Exchange rate tariffs are changing every 15 days",
@@ -1754,7 +2245,7 @@
           "domain": "gazetevatan.com"
         }
       ],
-      "id": 56
+      "id": 73
     },
     {
       "title": "Stock market in the new week (November 30 - December 4): Finding a new equilibrium after the tariff shock",
@@ -1782,7 +2273,7 @@
           "domain": "thoibaotaichinhvietnam.vn"
         }
       ],
-      "id": 57
+      "id": 74
     },
     {
       "title": "Pardubické novinky - Domestic - War fatigue is growing. Support for aid to Ukraine in Europe is declining",
@@ -1810,7 +2301,7 @@
           "domain": "pardubickenovinky.cz"
         }
       ],
-      "id": 58
+      "id": 75
     },
     {
       "title": "Severe weather in Argos: Floods, landslides and three 112 alerts –...",
@@ -1838,7 +2329,7 @@
           "domain": "capital.gr"
         }
       ],
-      "id": 59
+      "id": 76
     },
     {
       "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
@@ -1866,35 +2357,7 @@
           "domain": "arynews.tv"
         }
       ],
-      "id": 60
-    },
-    {
-      "title": "Spanish right-wing party sees potential victory in parliamentary elections",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Europe",
-      "place": "Denmark",
-      "lat": 54.744365081389596,
-      "lng": 7.944365081389595,
-      "desc": "1 recent report on elections coverage originating from Denmark.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
-      "translated": true,
-      "lang": "Danish",
-      "sources": [
-        {
-          "title": "Spanish right-wing party sees potential victory in parliamentary elections",
-          "url": "https://tidende.dk/ind-og-udland/udland/spansk-hoejrefloej-oejner-mulig-sejr-ved-parlamentsvalg/410180",
-          "domain": "tidende.dk"
-        }
-      ],
-      "id": 61
+      "id": 77
     },
     {
       "title": "An earthquake in the vicinity of an American metropolis triggered over 40 aftershocks.",
@@ -1922,7 +2385,7 @@
           "domain": "mk.ru"
         }
       ],
-      "id": 62
+      "id": 78
     },
     {
       "title": "China Responds to Taiwan Local Elections with Call for  Reunification  ",
@@ -1950,7 +2413,7 @@
           "domain": "english.aawsat.com"
         }
       ],
-      "id": 63
+      "id": 79
     },
     {
       "title": "Spaniards vote in elections that could end eight and a half years of Sánchez's rule",
@@ -1978,7 +2441,7 @@
           "domain": "shorouknews.com"
         }
       ],
-      "id": 64
+      "id": 80
     },
     {
       "title": "The importance of snap elections in a European country explained: The far right is on the doorstep",
@@ -2006,7 +2469,7 @@
           "domain": "mk.ru"
         }
       ],
-      "id": 65
+      "id": 81
     },
     {
       "title": "Tinubu remains the political triton among minnows in this election - Patrick Obahiagbon",
@@ -2034,35 +2497,7 @@
           "domain": "vanguardngr.com"
         }
       ],
-      "id": 66
-    },
-    {
-      "title": "Pivotal election in Spain",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 49.6443650813896,
-      "lng": 8.844365081389595,
-      "desc": "1 recent report on elections coverage originating from Germany.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "Pivotal election in Spain",
-          "url": "https://web.de/magazine/politik/schicksalswahl-spanien-42995300",
-          "domain": "web.de"
-        }
-      ],
-      "id": 67
+      "id": 82
     },
     {
       "title": "Karahan: Rental Inflation Has Declined from 66 Percent to 40 Percent",
@@ -2090,35 +2525,7 @@
           "domain": "memurlar.net"
         }
       ],
-      "id": 68
-    },
-    {
-      "title": "[Breaking News] Jang Dong-hyuk strongly criticizes the Future Response Fund… Lee Jae-myung's slush fund · For distributing cash during the g",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-11-29",
-      "region": "Asia-Pacific",
-      "place": "South Korea",
-      "lat": 34.3443650813896,
-      "lng": 126.24436508138959,
-      "desc": "1 recent report on elections coverage originating from South Korea.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-29T08:44:52.556Z",
-      "translated": true,
-      "lang": "Korean",
-      "sources": [
-        {
-          "title": "[Breaking News] Jang Dong-hyuk strongly criticizes the Future Response Fund… Lee Jae-myung's slush fund · For distributing cash during the general election",
-          "url": "https://www.pressian.com/pages/articles/2026112912290472117",
-          "domain": "pressian.com"
-        }
-      ],
-      "id": 69
+      "id": 83
     },
     {
       "title": "French inflation eases to 2 . 9 % in November - Shafaqna English | International Shia News & Fatwas",
@@ -2146,7 +2553,7 @@
           "domain": "en.shafaqna.com"
         }
       ],
-      "id": 70
+      "id": 84
     },
     {
       "title": "Spaniards vote in an election dominated by housing issues and potential far - right gains – Winnipeg Free Press",
@@ -2174,7 +2581,7 @@
           "domain": "winnipegfreepress.com"
         }
       ],
-      "id": 71
+      "id": 85
     },
     {
       "title": "Black Friday shoppers undeterred by inflation and bad weather",
@@ -2202,7 +2609,7 @@
           "domain": "asiaone.com"
         }
       ],
-      "id": 72
+      "id": 86
     },
     {
       "title": "INGEMMET identifies 69 critical areas in Lima and Callao in the event of a strong earthquake: Which districts are they in? Peru",
@@ -2230,7 +2637,7 @@
           "domain": "libero.pe"
         }
       ],
-      "id": 73
+      "id": 87
     },
     {
       "title": "A series of earthquakes in LA, debris fell at the airport, a plane canceled its landing:  This is big!",
@@ -2258,7 +2665,7 @@
           "domain": "ynet.co.il"
         }
       ],
-      "id": 74
+      "id": 88
     },
     {
       "title": "Taipei mayoral race : China - sanctioned candidate fails to win",
@@ -2286,7 +2693,7 @@
           "domain": "watoday.com.au"
         }
       ],
-      "id": 75
+      "id": 89
     },
     {
       "title": "Los Angeles Area Rattled by 5 . 0 Magnitude Earthquake",
@@ -2314,7 +2721,7 @@
           "domain": "livemint.com"
         }
       ],
-      "id": 76
+      "id": 90
     },
     {
       "title": "Several people died when an airstrike hit a wedding and a school in Myanmar",
@@ -2342,7 +2749,7 @@
           "domain": "444.hu"
         }
       ],
-      "id": 77
+      "id": 91
     },
     {
       "title": "An earthquake shook Los Angeles",
@@ -2370,7 +2777,7 @@
           "domain": "karjalainen.fi"
         }
       ],
-      "id": 78
+      "id": 92
     },
     {
       "title": "Floods leave farmers bankrupt in Northern Cape",
@@ -2398,7 +2805,7 @@
           "domain": "sanews.gov.za"
         }
       ],
-      "id": 79
+      "id": 93
     },
     {
       "title": "Arab News | Earthquake , multiple aftershocks rattle Los Angeles",
@@ -2426,7 +2833,7 @@
           "domain": "arabnews.com"
         }
       ],
-      "id": 80
+      "id": 94
     },
     {
       "title": "WW3 map shows 10 safest areas in united kingdom if we go to war - and 6 dangerous places",
@@ -2454,7 +2861,7 @@
           "domain": "aol.co.uk"
         }
       ],
-      "id": 81
+      "id": 95
     },
     {
       "title": "Magnitude 5.0 earthquake on the coast, near Los Angeles",
@@ -2482,7 +2889,7 @@
           "domain": "prealpina.it"
         }
       ],
-      "id": 82
+      "id": 96
     },
     {
       "title": "Among them are children and an infant... 30 people killed in an airstrike targeting a school in central Myanmar.",
@@ -2510,7 +2917,7 @@
           "domain": "okaz.com.sa"
         }
       ],
-      "id": 83
+      "id": 97
     },
     {
       "title": "Eight countries are pushing for Palestinian elections, and Abbas has set September 2027 as the date.",
@@ -2538,7 +2945,7 @@
           "domain": "okaz.com.sa"
         }
       ],
-      "id": 84
+      "id": 98
     },
     {
       "title": "Export ban: The Democratic Republic of the Congo is fighting for higher cobalt prices",
@@ -2566,7 +2973,7 @@
           "domain": "orf.at"
         }
       ],
-      "id": 85
+      "id": 99
     },
     {
       "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
@@ -2594,7 +3001,7 @@
           "domain": "aol.co.uk"
         }
       ],
-      "id": 86
+      "id": 100
     },
     {
       "title": "UK biggest - spending government department confirms it was hit by a cyberattack",
@@ -2622,7 +3029,7 @@
           "domain": "therecord.com"
         }
       ],
-      "id": 87
+      "id": 101
     },
     {
       "title": "United Kingdom confirms deliberate cyberattack on government department",
@@ -2650,7 +3057,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 88
+      "id": 102
     },
     {
       "title": "Cyberattacks are increasing the costs of protecting businesses in Greece",
@@ -2678,7 +3085,7 @@
           "domain": "sbctv.gr"
         }
       ],
-      "id": 89
+      "id": 103
     },
     {
       "title": "The risk of cyberattacks on physical AI... Professor Katsunari Yoshioka of Yokohama National University says, \"Take measures before actual d",
@@ -2706,7 +3113,7 @@
           "domain": "tokyo-np.co.jp"
         }
       ],
-      "id": 90
+      "id": 104
     },
     {
       "title": "Tokyo core consumer inflation hits 16 - month high of 2 . 9 pct in November",
@@ -2734,91 +3141,7 @@
           "domain": "japanherald.com"
         }
       ],
-      "id": 91
-    },
-    {
-      "title": "Economist Bilal Shuaib: Shipping costs have quadrupled since the Israeli-Iranian war.",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Africa",
-      "place": "Egypt",
-      "lat": 26.8,
-      "lng": 33,
-      "desc": "1 recent report on conflict coverage originating from Egypt.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-28T10:24:38.576Z",
-      "translated": true,
-      "lang": "Arabic",
-      "sources": [
-        {
-          "title": "Economist Bilal Shuaib: Shipping costs have quadrupled since the Israeli-Iranian war.",
-          "url": "https://www.elwatannews.com/news/details/8405660",
-          "domain": "elwatannews.com"
-        }
-      ],
-      "id": 92
-    },
-    {
-      "title": "The exchange rate of 100 Japanese yen at the Central Bank today, Saturday",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Africa",
-      "place": "Egypt",
-      "lat": 28.355634918610406,
-      "lng": 32.355634918610406,
-      "desc": "1 recent report on monetary policy coverage originating from Egypt.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-28T10:24:38.576Z",
-      "translated": true,
-      "lang": "Arabic",
-      "sources": [
-        {
-          "title": "The exchange rate of 100 Japanese yen at the Central Bank today, Saturday",
-          "url": "https://www.vetogate.com/5779805",
-          "domain": "vetogate.com"
-        }
-      ],
-      "id": 93
-    },
-    {
-      "title": "Iranian War General Warns Trump Not to Be Reckless: Any Position That Poses a Threat Will Be Considered a Legitimate Target",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-11-28",
-      "region": "Asia-Pacific",
-      "place": "Indonesia",
-      "lat": -0.8,
-      "lng": 116.10000000000001,
-      "desc": "1 recent report on conflict coverage originating from Indonesia.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-11-28T10:24:38.576Z",
-      "translated": true,
-      "lang": "Indonesian",
-      "sources": [
-        {
-          "title": "Iranian War General Warns Trump Not to Be Reckless: Any Position That Poses a Threat Will Be Considered a Legitimate Target",
-          "url": "https://siap.viva.co.id/news/29345-jenderal-perang-iran-ingatkan-trump-jangan-gegabah-setiap-posisi-yang-menimbulkan-ancaman-akan-dijadikan-target-sah",
-          "domain": "siap.viva.co.id"
-        }
-      ],
-      "id": 94
+      "id": 105
     }
   ]
 }
