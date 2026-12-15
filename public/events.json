@@ -1,51 +1,8 @@
 {
-  "generatedAt": "2026-12-14T07:50:29.718Z",
+  "generatedAt": "2026-12-15T05:03:44.068Z",
   "schemaVersion": 2,
   "source": "GDELT DOC 2.0",
   "events": [
-    {
-      "title": "Major central banks keep hiking rates , but next year could see some cuts",
-      "category": "Monetary Policy",
-      "severity": "Critical",
-      "date": "2026-12-10",
-      "region": "North America",
-      "place": "United States",
-      "lat": 41.0556349186104,
-      "lng": -96.8443650813896,
-      "desc": "21 recent reports on monetary policy coverage originating from United States.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 21,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Major central banks keep hiking rates , but next year could see some cuts",
-          "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
-          "domain": "aol.com"
-        },
-        {
-          "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-          "url": "https://radio.wpsu.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-          "domain": "radio.wpsu.org"
-        },
-        {
-          "title": "Swiss Central Bank Holds Key Rate At Zero",
-          "url": "https://www.rttnews.com/story.aspx?Id=3722161",
-          "domain": "rttnews.com"
-        },
-        {
-          "title": "CPI inflation report November 2026 : ",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-          "domain": "cnbc.com"
-        }
-      ],
-      "id": 1
-    },
     {
       "title": "The Museum of Shipbuilding on Khortytsia destroyed by Russian attack | News from Ukraine",
       "category": "Conflict",
@@ -87,7 +44,7 @@
           "domain": "wz.lviv.ua"
         }
       ],
-      "id": 2
+      "id": 1
     },
     {
       "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
@@ -125,45 +82,7 @@
           "domain": "foxnews.com"
         }
       ],
-      "id": 3
-    },
-    {
-      "title": "Mexico: The government is trying to locate 80 Mexicans who were recruited to fight in the Russia-Ukraine war",
-      "category": "Conflict",
-      "severity": "Medium",
-      "date": "2026-12-12",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 39.1,
-      "lng": 24,
-      "desc": "3 recent reports on conflict coverage originating from Greece.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 3,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Mexico: The government is trying to locate 80 Mexicans who were recruited to fight in the Russia-Ukraine war",
-          "url": "https://www.focusfm.gr/mexiko-i-kyvernisi-prospathei-na-entopisei-80-mexikanoys-poy-stratologithikan-ston-polemo-rosias-oykranias/",
-          "domain": "focusfm.gr"
-        },
-        {
-          "title": "Trump - Iran: CENTCOM's warning 13 days before the war",
-          "url": "https://www.tovima.gr/2026/12/10/world/tramp-iran-i-proeidopoiisi-tou-centcom-13-imeres-prin-ton-polemo/",
-          "domain": "tovima.gr"
-        },
-        {
-          "title": "Lebanon on the brink of civil war",
-          "url": "https://www.tovima.gr/2026/12/09/world/o-livanos-sta-prothyra-emfyliou/",
-          "domain": "tovima.gr"
-        }
-      ],
-      "id": 4
+      "id": 2
     },
     {
       "title": "Xiong Yuan: Why did gold rebound after the Federal Reserve's hawkish rate hike in December?",
@@ -196,7 +115,7 @@
           "domain": "cfi.net.cn"
         }
       ],
-      "id": 5
+      "id": 3
     },
     {
       "title": "Amarjeet said - Smriti, Nitin are coming to dance: He said - Earlier they used to dance with cylinders, now they are silent on inflation, BJ",
@@ -229,7 +148,7 @@
           "domain": "thehindu.com"
         }
       ],
-      "id": 6
+      "id": 4
     },
     {
       "title": "Trump: Putin has accepted my proposal for a ceasefire in Ukraine",
@@ -262,139 +181,7 @@
           "domain": "online-news.it"
         }
       ],
-      "id": 7
-    },
-    {
-      "title": "War in Ukraine: Zelensky also supports ceasefires over the holidays",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 51.2,
-      "lng": 12.600000000000001,
-      "desc": "2 recent reports on conflict coverage originating from Germany.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "War in Ukraine: Zelensky also supports ceasefires over the holidays",
-          "url": "https://www.lr-online.de/nachrichten/politik/waffenruhen-ueber-die-feiertage-nach-gespraech-mit-trump-selenskyj-unterstuetzt-drei-waffenruhen-79848765.html",
-          "domain": "lr-online.de"
-        },
-        {
-          "title": "Putin swears Russians to continue the war on a TV show",
-          "url": "https://www.come-on.de/politik/putin-schwoert-russen-bei-tv-show-auf-kriegsfortsetzung-ein-zr-94632251.html",
-          "domain": "come-on.de"
-        }
-      ],
-      "id": 8
-    },
-    {
-      "title": "With a vigil, they remember the victims of Calderón's War on Drugs",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "North America",
-      "place": "Mexico",
-      "lat": 23.6,
-      "lng": -100.39999999999999,
-      "desc": "2 recent reports on conflict coverage originating from Mexico.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "With a vigil, they remember the victims of Calderón's War on Drugs",
-          "url": "https://www.eluniversal.com.mx/nacion/con-velada-recuerdan-a-las-victimas-de-la-guerra-contra-el-narco-de-calderon-acusan-que-fue-absolutamente-fallida/",
-          "domain": "eluniversal.com.mx"
-        },
-        {
-          "title": "From First Communion to Crime, 20 Years into the War on Drugs - Quadratín",
-          "url": "https://www.quadratin.com.mx/justicia/de-la-primera-comunion-al-crimen-a-20-anos-de-la-guerra-contra-el-narco/",
-          "domain": "quadratin.com.mx"
-        }
-      ],
-      "id": 9
-    },
-    {
-      "title": "Fed, take note: Inflation in the U.S. slowed in November due to falling gas prices",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "North America",
-      "place": "Mexico",
-      "lat": 25.155634918610406,
-      "lng": -101.04436508138959,
-      "desc": "2 recent reports on monetary policy coverage originating from Mexico.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Fed, take note: Inflation in the U.S. slowed in November due to falling gas prices",
-          "url": "https://www.elfinanciero.com.mx/bloomberg/2026/12/10/fed-ojo-aqui-inflacion-en-eu-se-desacelera-en-noviembre-por-caida-del-precio-de-la-gasolina/",
-          "domain": "elfinanciero.com.mx"
-        },
-        {
-          "title": "La Jornada: The Fed raises interest rates despite pressure from Trump",
-          "url": "https://www.jornada.com.mx/2026/12/10/economia/018n1eco",
-          "domain": "jornada.com.mx"
-        }
-      ],
-      "id": 10
-    },
-    {
-      "title": "Papuans protest across Indonesia , urge new referendum",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "Australia",
-      "lat": -26.855634918610406,
-      "lng": 132.24436508138962,
-      "desc": "2 recent reports on elections coverage originating from Australia.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Papuans protest across Indonesia , urge new referendum",
-          "url": "https://www.perthnow.com.au/news/politics/papuans-protest-across-indonesia-urge-new-referendum-c-23282743",
-          "domain": "perthnow.com.au"
-        },
-        {
-          "title": "Papuans protest across Indonesia , urge new referendum",
-          "url": "https://www.thecourier.com.au/story/9407073/papuans-protest-across-indonesia-urge-new-referendum/",
-          "domain": "thecourier.com.au"
-        }
-      ],
-      "id": 11
+      "id": 5
     },
     {
       "title": "Italian Parliamentarian says that ceasefire in Gaza must be genuine , not illusory",
@@ -422,7 +209,7 @@
           "domain": "english.wafa.ps"
         }
       ],
-      "id": 12
+      "id": 6
     },
     {
       "title": "Israel rules out Palestinian statehood in Gaza war policy speech",
@@ -450,7 +237,7 @@
           "domain": "straitstimes.com"
         }
       ],
-      "id": 13
+      "id": 7
     },
     {
       "title": "Seven Palestinians killed in Gaza airstrikes, and the new Israeli government reshuffles the diplomatic and security landscape.",
@@ -478,7 +265,7 @@
           "domain": "bbc.com"
         }
       ],
-      "id": 14
+      "id": 8
     },
     {
       "title": "Persistent inflation puts the ECB in a position to raise interest rates for the third time",
@@ -506,7 +293,7 @@
           "domain": "vietstock.vn"
         }
       ],
-      "id": 15
+      "id": 9
     },
     {
       "title": "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
@@ -534,7 +321,7 @@
           "domain": "business-standard.com"
         }
       ],
-      "id": 16
+      "id": 10
     },
     {
       "title": "🚨EXCLUSIVE : Former CIA Agent Just BLEW The Doors Off How U . S . Elections Are Stolen , ",
@@ -562,7 +349,7 @@
           "domain": "alipac.us"
         }
       ],
-      "id": 17
+      "id": 11
     },
     {
       "title": "Canada , U . S . unlikely to sign trade deal at G20 : sources",
@@ -590,7 +377,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 18
+      "id": 12
     },
     {
       "title": "Price war, Business | These are the foods that have risen the most in price",
@@ -618,7 +405,7 @@
           "domain": "ta.no"
         }
       ],
-      "id": 19
+      "id": 13
     },
     {
       "title": "If the minimum wage rises in 2027, the amount from the last inflation would be more than $1,800,000: we estimate",
@@ -646,7 +433,7 @@
           "domain": "tropicanafm.com"
         }
       ],
-      "id": 20
+      "id": 14
     },
     {
       "title": "US to impose export controls on quantum computing technology",
@@ -674,875 +461,7 @@
           "domain": "freemalaysiatoday.com"
         }
       ],
-      "id": 21
-    },
-    {
-      "title": "Over 120 votes recovered during recount. Zhang Jun's legal team identifies four major electoral irregularities and files for election invali",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "Taiwan",
-      "lat": 22.144365081389594,
-      "lng": 119.40436508138959,
-      "desc": "1 recent report on elections coverage originating from Taiwan.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "Over 120 votes recovered during recount. Zhang Jun's legal team identifies four major electoral irregularities and files for election invalidation by the 19th - Politics",
-          "url": "https://www.chinatimes.com/realtimenews/20261212002070-260407",
-          "domain": "chinatimes.com"
-        }
-      ],
-      "id": 22
-    },
-    {
-      "title": "International oil prices plummet on expectations of easing tensions in the Iran conflict… Brent crude down 6% [Update]",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "South Korea",
-      "lat": 37.4556349186104,
-      "lng": 126.24436508138959,
-      "desc": "1 recent report on energy coverage originating from South Korea.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Korean",
-      "sources": [
-        {
-          "title": "International oil prices plummet on expectations of easing tensions in the Iran conflict… Brent crude down 6% [Update]",
-          "url": "https://www.etoday.co.kr/news/view/2660009",
-          "domain": "etoday.co.kr"
-        }
-      ],
-      "id": 23
-    },
-    {
-      "title": "Russia and Ukraine agree on two ceasefires and the exchange of thousands of prisoners of war",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "Vietnam",
-      "lat": 14.06,
-      "lng": 110.5,
-      "desc": "1 recent report on conflict coverage originating from Vietnam.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Vietnamese",
-      "sources": [
-        {
-          "title": "Russia and Ukraine agree on two ceasefires and the exchange of thousands of prisoners of war",
-          "url": "https://thanhnien.vn/nga-va-ukraine-dong-y-ngung-ban-2-dot-va-trao-doi-hang-ngan-tu-binh-185261212063421443.htm",
-          "domain": "thanhnien.vn"
-        }
-      ],
-      "id": 24
-    },
-    {
-      "title": "God of War: The Game Awards World Premiere Trailer for Laufey Revealed: Exclusive to PS5 on May 20, 2027",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 35.9,
-      "lng": 106.4,
-      "desc": "1 recent report on conflict coverage originating from China.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "God of War: The Game Awards World Premiere Trailer for Laufey Revealed: Exclusive to PS5 on May 20, 2027",
-          "url": "https://game.zol.com.cn/1282/12826623.html",
-          "domain": "game.zol.com.cn"
-        }
-      ],
-      "id": 25
-    },
-    {
-      "title": "The United States imposes counterterrorism sanctions on two leaders of Al-Qaeda's Yemeni branch",
-      "category": "Sanctions",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 35.9,
-      "lng": 102,
-      "desc": "1 recent report on sanctions coverage originating from China.",
-      "markets": [
-        "FX",
-        "Commodities",
-        "Banks"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "The United States imposes counterterrorism sanctions on two leaders of Al-Qaeda's Yemeni branch",
-          "url": "https://www.voachinese.com/a/us-imposes-terrorism-sanctions-on-2-leaders-of-al-qaida-s-yemen-affiliate-20261211/8234073.html",
-          "domain": "voachinese.com"
-        }
-      ],
-      "id": 26
-    },
-    {
-      "title": "CME Gets Provincial Funding For Technology Grants To Tariff - hit SMEs",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "North America",
-      "place": "Canada",
-      "lat": 58.300000000000004,
-      "lng": -106.3,
-      "desc": "1 recent report on trade & tariffs coverage originating from Canada.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "CME Gets Provincial Funding For Technology Grants To Tariff - hit SMEs",
-          "url": "https://www.canplastics.com/news/cme-gets-provincial-funding-for-technology-grants-to-tariff-hit-smes/1003471800/",
-          "domain": "canplastics.com"
-        }
-      ],
-      "id": 27
-    },
-    {
-      "title": "Sanctions aren't working. Russia is still buying from the West.",
-      "category": "Sanctions",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Europe",
-      "place": "Poland",
-      "lat": 51.9,
-      "lng": 16.900000000000002,
-      "desc": "1 recent report on sanctions coverage originating from Poland.",
-      "markets": [
-        "FX",
-        "Commodities",
-        "Banks"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Polish",
-      "sources": [
-        {
-          "title": "Sanctions aren't working. Russia is still buying from the West.",
-          "url": "https://wiadomosci.wp.pl/sankcje-nie-dzialaja-rosja-wciaz-kupuje-na-zachodzie-7360657110439968a",
-          "domain": "wiadomosci.wp.pl"
-        }
-      ],
-      "id": 28
-    },
-    {
-      "title": "Statement from the İskilip District Governorship regarding the damage assessment efforts related to the 5.5 magnitude earthquake",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Europe",
-      "place": "Turkey",
-      "lat": 37.44436508138959,
-      "lng": 36.755634918610404,
-      "desc": "1 recent report on disaster & logistics coverage originating from Turkey.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Turkish",
-      "sources": [
-        {
-          "title": "Statement from the İskilip District Governorship regarding the damage assessment efforts related to the 5.5 magnitude earthquake",
-          "url": "https://www.aa.com.tr/tr/gundem/iskilip-kaymakamligindan-5-5-buyuklugundeki-depremle-ilgili-hasar-tespit-calismalarina-iliskin-aciklama/4156395",
-          "domain": "aa.com.tr"
-        }
-      ],
-      "id": 29
-    },
-    {
-      "title": "Oil prices fell following the change of government in Israel",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Latin America",
-      "place": "Argentina",
-      "lat": -36.8443650813896,
-      "lng": -65.1556349186104,
-      "desc": "1 recent report on energy coverage originating from Argentina.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Oil prices fell following the change of government in Israel",
-          "url": "https://www.rosario3.com/-economia-negocios-agro-/bajo-el-precio-del-petroleo-tras-el-cambio-de-gobierno-en-israel-20261211-0058.html",
-          "domain": "rosario3.com"
-        }
-      ],
-      "id": 30
-    },
-    {
-      "title": "U.S. Stock Market After-Hours Update: Nasdaq futures rose 1. 28%, with broad gains across the Magnificent Seven tech giants, and Google up 0",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 37.4556349186104,
-      "lng": 102.6443650813896,
-      "desc": "1 recent report on energy coverage originating from China.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "U.S. Stock Market After-Hours Update: Nasdaq futures rose 1. 28%, with broad gains across the Magnificent Seven tech giants, and Google up 0. 42%; Most memory chip stocks rose, with Micron Technology up 0. 5%, SanDisk rose 0. 37%; U.S. crude oil prices plummeted, while gold and silver prices rose in tandem.",
-          "url": "https://www.163.com/dy/article/LDUGECV90519C6T9.html",
-          "domain": "163.com"
-        }
-      ],
-      "id": 31
-    },
-    {
-      "title": "Campinas will hold a donation campaign for flood victims this Saturday",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Latin America",
-      "place": "Brazil",
-      "lat": -15.755634918610404,
-      "lng": -50.3443650813896,
-      "desc": "1 recent report on disaster & logistics coverage originating from Brazil.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Portuguese",
-      "sources": [
-        {
-          "title": "Campinas will hold a donation campaign for flood victims this Saturday",
-          "url": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-campanha-de-doacoes-para-vitimas-das-chuvas-neste-sabado/",
-          "domain": "acidadeon.com"
-        }
-      ],
-      "id": 32
-    },
-    {
-      "title": "ANEEL approves time-of-use tariffs for high-consumption units",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-12",
-      "region": "Latin America",
-      "place": "Brazil",
-      "lat": -12,
-      "lng": -51.9,
-      "desc": "1 recent report on trade & tariffs coverage originating from Brazil.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Portuguese",
-      "sources": [
-        {
-          "title": "ANEEL approves time-of-use tariffs for high-consumption units",
-          "url": "https://www.correiodopovo.com.br/not%c3%adcias/economia/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo-1.1772515",
-          "domain": "correiodopovo.com.br"
-        }
-      ],
-      "id": 33
-    },
-    {
-      "title": "The trailer of Sanjay Leela Bhansali's Love & War created a stir, Ranbir - Vicky's clash called the biggest film of 2027 – Sanjeevni Today",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "India",
-      "lat": 22.4,
-      "lng": 80.9,
-      "desc": "1 recent report on conflict coverage originating from India.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Hindi",
-      "sources": [
-        {
-          "title": "The trailer of Sanjay Leela Bhansali's Love & War created a stir, Ranbir - Vicky's clash called the biggest film of 2027 – Sanjeevni Today",
-          "url": "https://sanjeevnitoday.com/82689/",
-          "domain": "sanjeevnitoday.com"
-        }
-      ],
-      "id": 34
-    },
-    {
-      "title": "From 22% to zero tariffs, China will import 1.868 million tons of durians in 2025.",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 38.1,
-      "lng": 104.2,
-      "desc": "1 recent report on trade & tariffs coverage originating from China.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "From 22% to zero tariffs, China will import 1.868 million tons of durians in 2025.",
-          "url": "https://baijiahao.baidu.com/s?id=1884185210290402465",
-          "domain": "baijiahao.baidu.com"
-        }
-      ],
-      "id": 35
-    },
-    {
-      "title": "Putin reiterates the goal of the war in Ukraine, declaring that Russia must seize all of Donbas.",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "Thailand",
-      "lat": 15.9,
-      "lng": 103.19,
-      "desc": "1 recent report on conflict coverage originating from Thailand.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Thai",
-      "sources": [
-        {
-          "title": "Putin reiterates the goal of the war in Ukraine, declaring that Russia must seize all of Donbas.",
-          "url": "https://www.dailynews.co.th/news/6429418/",
-          "domain": "dailynews.co.th"
-        }
-      ],
-      "id": 36
-    },
-    {
-      "title": "Wall Street declines following inflation data",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 40.6556349186104,
-      "lng": 23.355634918610406,
-      "desc": "1 recent report on monetary policy coverage originating from Greece.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Wall Street declines following inflation data",
-          "url": "https://www.euro2day.gr/news/world/article-market/2384248/ypohorei-h-wall-street-meta-ta-stoiheia-gia-ton-pl.html",
-          "domain": "euro2day.gr"
-        }
-      ],
-      "id": 37
-    },
-    {
-      "title": "Fed rate hike shows Trump's waning influence over the central bank",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Latin America",
-      "place": "Brazil",
-      "lat": -12.644365081389594,
-      "lng": -50.3443650813896,
-      "desc": "1 recent report on monetary policy coverage originating from Brazil.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Portuguese",
-      "sources": [
-        {
-          "title": "Fed rate hike shows Trump's waning influence over the central bank",
-          "url": "https://www.infomoney.com.br/economia/alta-de-juros-pelo-fed-mostra-influencia-cada-vez-menor-de-trump-sobre-banco-central/",
-          "domain": "infomoney.com.br"
-        }
-      ],
-      "id": 38
-    },
-    {
-      "title": "Breaking News / U.S. November CPI is out! Inflation at 3.7% meets expectations. Taiwan Index Futures experience volatility during the night ",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "Taiwan",
-      "lat": 25.255634918610404,
-      "lng": 122.5156349186104,
-      "desc": "1 recent report on monetary policy coverage originating from Taiwan.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "Breaking News / U.S. November CPI is out! Inflation at 3.7% meets expectations. Taiwan Index Futures experience volatility during the night session | ETtoday Finance Cloud",
-          "url": "https://finance.ettoday.net/news/3286855",
-          "domain": "finance.ettoday.net"
-        }
-      ],
-      "id": 39
-    },
-    {
-      "title": "Trump's tariffs: Cars cost up to $6,000 more",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "North America",
-      "place": "United States",
-      "lat": 41.7,
-      "lng": -98.4,
-      "desc": "1 recent report on trade & tariffs coverage originating from United States.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Trump's tariffs: Cars cost up to $6,000 more",
-          "url": "https://eldiariony.com/2026/12/10/aranceles-de-trump-elevan-el-precio-de-los-autos-pagarias-hasta-6000-mas/",
-          "domain": "eldiariony.com"
-        }
-      ],
-      "id": 40
-    },
-    {
-      "title": "Earthquake shakes northern Chile: Check the magnitude and epicenter of the quake",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Latin America",
-      "place": "Chile",
-      "lat": -37.25563491861041,
-      "lng": -69.94436508138959,
-      "desc": "1 recent report on disaster & logistics coverage originating from Chile.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Earthquake shakes northern Chile: Check the magnitude and epicenter of the quake",
-          "url": "https://www.radioagricultura.cl/noticias/nacional/temblor-sacude-el-norte-de-chile-revisa-la-magnitud-y-epicentro-del-sismo-9_20261210/",
-          "domain": "radioagricultura.cl"
-        }
-      ],
-      "id": 41
-    },
-    {
-      "title": "Police report: Morocco, the DGED, and the invasion of Ceuta",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Spain",
-      "lat": 40.2,
-      "lng": -1.5,
-      "desc": "1 recent report on conflict coverage originating from Spain.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Police report: Morocco, the DGED, and the invasion of Ceuta",
-          "url": "https://www.estrelladigital.es/espana/tribunales/policia-informe-cgi-invasion-ceuta-dged-pugna-sucesoria-marruecos/20261210142136454953.html",
-          "domain": "estrelladigital.es"
-        }
-      ],
-      "id": 42
-    },
-    {
-      "title": "Inflation in the United States remained at 3.7% in November",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Switzerland",
-      "lat": 48.3556349186104,
-      "lng": 9.755634918610404,
-      "desc": "1 recent report on monetary policy coverage originating from Switzerland.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "Inflation in the United States remained at 3.7% in November",
-          "url": "https://www.fuw.ch/us-inflation-verharrt-bei-3-7-380714676765",
-          "domain": "fuw.ch"
-        }
-      ],
-      "id": 43
-    },
-    {
-      "title": "Naoussa: General nighttime water outage due to damage caused by gas pipeline works",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 40.6556349186104,
-      "lng": 20.244365081389596,
-      "desc": "1 recent report on energy coverage originating from Greece.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Naoussa: General nighttime water outage due to damage caused by gas pipeline works",
-          "url": "https://www.pliroforiodotis.gr/naousa-geniki-nychterini-diakopi-nerou-logo-vlavon-apo-ta-erga-fysikou-aeriou/",
-          "domain": "pliroforiodotis.gr"
-        }
-      ],
-      "id": 44
-    },
-    {
-      "title": "Are they running a sauna at home? The perception of natural gas was shattered live on air.",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Turkey",
-      "lat": 40.5556349186104,
-      "lng": 33.6443650813896,
-      "desc": "1 recent report on energy coverage originating from Turkey.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Turkish",
-      "sources": [
-        {
-          "title": "Are they running a sauna at home? The perception of natural gas was shattered live on air.",
-          "url": "https://www.yeniakit.com.tr/haber/evde-sauna-mi-calistiriyorlar-bunlar-dogal-gaz-algisi-canli-yayinda-curutuldu-2038415.html",
-          "domain": "yeniakit.com.tr"
-        }
-      ],
-      "id": 45
-    },
-    {
-      "title": "U.S. inflation remains at 3.7 percent in November",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Austria",
-      "lat": 49.0556349186104,
-      "lng": 16.155634918610403,
-      "desc": "1 recent report on monetary policy coverage originating from Austria.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "U.S. inflation remains at 3.7 percent in November",
-          "url": "https://orf.at/stories/3450650/",
-          "domain": "orf.at"
-        }
-      ],
-      "id": 46
-    },
-    {
-      "title": "In November, inflation in the United States remained high, at 3.7 percent.",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Italy",
-      "lat": 43.4556349186104,
-      "lng": 14.155634918610405,
-      "desc": "1 recent report on monetary policy coverage originating from Italy.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Italian",
-      "sources": [
-        {
-          "title": "In November, inflation in the United States remained high, at 3.7 percent.",
-          "url": "https://www.ilpost.it/2026/12/10/novembre-stati-uniti-inflazione-prezzi/",
-          "domain": "ilpost.it"
-        }
-      ],
-      "id": 47
-    },
-    {
-      "title": "MARKETS United States / Wall Street expects declines – Inflation data meet forecasts",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 52.755634918610404,
-      "lng": 11.955634918610405,
-      "desc": "1 recent report on monetary policy coverage originating from Germany.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "MARKETS United States / Wall Street expects declines – Inflation data meet forecasts",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70356421-maerkte-usa-wall-street-mit-abgaben-erwartet-inflationsdaten-treffen-prognosen-015.htm",
-          "domain": "finanznachrichten.de"
-        }
-      ],
-      "id": 48
-    },
-    {
-      "title": "Andi Sudirman's Prayer for Amran Ahead of the Vice Presidential Election",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Asia-Pacific",
-      "place": "Indonesia",
-      "lat": -2.355634918610405,
-      "lng": 112.3443650813896,
-      "desc": "1 recent report on elections coverage originating from Indonesia.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Indonesian",
-      "sources": [
-        {
-          "title": "Andi Sudirman's Prayer for Amran Ahead of the Vice Presidential Election",
-          "url": "https://www.merdeka.com/politik/read/8352155/doa-andi-sudirman-untuk-amran-jelang-pemilihan-wapres",
-          "domain": "merdeka.com"
-        }
-      ],
-      "id": 49
-    },
-    {
-      "title": "Negative inflation in one month in the U.S., but far from the Fed's target. Prices have...",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Romania",
-      "lat": 47.4556349186104,
-      "lng": 26.525634918610404,
-      "desc": "1 recent report on monetary policy coverage originating from Romania.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Romanian",
-      "sources": [
-        {
-          "title": "Negative inflation in one month in the U.S., but far from the Fed's target. Prices have...",
-          "url": "https://www.zf.ro/business-international/inflatie-negativa-intr-o-luna-in-sua-dar-departe-de-tinta-fed-preturile-au-scazut-cu-0-1-in-noiembrie-in-principal-datorita-ieftinirii-benzinei-23300756",
-          "domain": "zf.ro"
-        }
-      ],
-      "id": 50
-    },
-    {
-      "title": "The Central Bank announced its final interest rate decision of the year.",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Turkey",
-      "lat": 40.5556349186104,
-      "lng": 36.755634918610404,
-      "desc": "1 recent report on monetary policy coverage originating from Turkey.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": true,
-      "lang": "Turkish",
-      "sources": [
-        {
-          "title": "The Central Bank announced its final interest rate decision of the year.",
-          "url": "https://www.memleket.com.tr/merkez-bankasi-yilin-son-faiz-kararini-acikladi-2368507h.htm",
-          "domain": "memleket.com.tr"
-        }
-      ],
-      "id": 51
-    },
-    {
-      "title": "OPEC Fund for International Development : OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-10",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 52.755634918610404,
-      "lng": 8.844365081389595,
-      "desc": "1 recent report on energy coverage originating from Germany.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-13T02:51:50.917Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "OPEC Fund for International Development : OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70356372-opec-fund-for-international-development-opec-fund-approves-record-us-dollar-1-85-billion-in-fourth-quarter-financing-008.htm",
-          "domain": "finanznachrichten.de"
-        }
-      ],
-      "id": 52
+      "id": 15
     }
   ]
 }
