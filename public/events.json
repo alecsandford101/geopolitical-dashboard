@@ -1,51 +1,8 @@
 {
-  "generatedAt": "2026-12-20T12:29:14.515Z",
+  "generatedAt": "2026-12-20T17:45:11.219Z",
   "schemaVersion": 2,
   "source": "GDELT DOC 2.0",
   "events": [
-    {
-      "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-      "category": "Conflict",
-      "severity": "Medium",
-      "date": "2026-12-19",
-      "region": "North America",
-      "place": "United States",
-      "lat": 39.5,
-      "lng": -96.2,
-      "desc": "4 recent reports on conflict coverage originating from United States.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 4,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-          "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
-          "domain": "wsau.com"
-        },
-        {
-          "title": "Coordinated by his stepdaughter , 99 - year - old veteran gets Korean War - era museum tour",
-          "url": "https://wgxa.tv/news/local/99-year-old-army-veteran-robert-fleming-tours-museum-of-aviation-in-korean-war-tribute-bib-anne-stepdaughter-seoul-north-carolina-state-university-textile-managment-era-american-proud-30-miles-1950-fired-remember-fantastic-us",
-          "domain": "wgxa.tv"
-        },
-        {
-          "title": "US military strike on a boat in the Caribbean kills 3 people",
-          "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420",
-          "domain": "mynbc5.com"
-        },
-        {
-          "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-          "url": "https://www.933thedrive.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
-          "domain": "933thedrive.com"
-        }
-      ],
-      "id": 1
-    },
     {
       "title": "M3 . 6 earthquake strikes near Las Tablas , Panama",
       "category": "Disaster & Logistics",
@@ -82,7 +39,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 2
+      "id": 1
     },
     {
       "title": "The central bank has raised interest rates and eased restrictions! Real Estate Agents: Good news for homebuyers looking to upgrade, but thes",
@@ -120,7 +77,106 @@
           "domain": "udn.com"
         }
       ],
+      "id": 2
+    },
+    {
+      "title": "The Pope welcomes the Christmas ceasefire in Ukraine with hope and calls for the weapons to truly fall silent",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Europe",
+      "place": "Spain",
+      "lat": 40.2,
+      "lng": -1.5,
+      "desc": "2 recent reports on conflict coverage originating from Spain.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "The Pope welcomes the Christmas ceasefire in Ukraine with hope and calls for the weapons to truly fall silent",
+          "url": "https://www.europapress.es/sociedad/noticia-papa-recibe-esperanza-alto-fuego-navideno-ucrania-pide-callen-verdaderamente-armas-20261220123919.html",
+          "domain": "europapress.es"
+        },
+        {
+          "title": "War with Russia?, by Manuel Castells",
+          "url": "https://www.lavanguardia.com/opinion/20261219/11711822/guerra-rusia.html",
+          "domain": "lavanguardia.com"
+        }
+      ],
       "id": 3
+    },
+    {
+      "title": "Putin in the interest rate trap: Russia's economic problems are growing",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 52.755634918610404,
+      "lng": 11.955634918610405,
+      "desc": "2 recent reports on monetary policy coverage originating from Germany.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Putin in the interest rate trap: Russia's economic problems are growing",
+          "url": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
+          "domain": "hna.de"
+        },
+        {
+          "title": "Gold: interest rate hike on the way!",
+          "url": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
+          "domain": "stock-world.de"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "title": "Competitive industry central to unlocking trade deal potential",
+      "category": "Trade & Tariffs",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Asia-Pacific",
+      "place": "India",
+      "lat": 24.599999999999998,
+      "lng": 78.7,
+      "desc": "2 recent reports on trade & tariffs coverage originating from India.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Industrials"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Competitive industry central to unlocking trade deal potential",
+          "url": "https://www.hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
+          "domain": "hindustantimes.com"
+        },
+        {
+          "title": "  India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
+          "domain": "economictimes.indiatimes.com"
+        }
+      ],
+      "id": 5
     },
     {
       "title": "Earthquake Saturday morning in an unusual area of ​​Romania. It was felt in six cities",
@@ -153,40 +209,7 @@
           "domain": "mediafax.ro"
         }
       ],
-      "id": 4
-    },
-    {
-      "title": "Putin in the interest rate trap: Russia's economic problems are growing",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 52.755634918610404,
-      "lng": 11.955634918610405,
-      "desc": "2 recent reports on monetary policy coverage originating from Germany.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "Putin in the interest rate trap: Russia's economic problems are growing",
-          "url": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
-          "domain": "hna.de"
-        },
-        {
-          "title": "Gold: interest rate hike on the way!",
-          "url": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
-          "domain": "stock-world.de"
-        }
-      ],
-      "id": 5
+      "id": 6
     },
     {
       "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
@@ -217,39 +240,6 @@
           "title": "  Bibles , babies , borders and bullet : Hegseth campaign - style speech at AmericaFest",
           "url": "https://mymotherlode.com/news/national/general-election/11401179/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest.html",
           "domain": "mymotherlode.com"
-        }
-      ],
-      "id": 6
-    },
-    {
-      "title": "Competitive industry central to unlocking trade deal potential",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Asia-Pacific",
-      "place": "India",
-      "lat": 24.599999999999998,
-      "lng": 78.7,
-      "desc": "2 recent reports on trade & tariffs coverage originating from India.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-20T00:55:53.550Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Competitive industry central to unlocking trade deal potential",
-          "url": "https://www.hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
-          "domain": "hindustantimes.com"
-        },
-        {
-          "title": "  India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
-          "domain": "economictimes.indiatimes.com"
         }
       ],
       "id": 7
@@ -354,6 +344,174 @@
       "id": 10
     },
     {
+      "title": "Rubio believes that Russia and Ukraine are not yet ready to conclude an agreement to end the war",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Europe",
+      "place": "Ukraine",
+      "lat": 48.4,
+      "lng": 33.4,
+      "desc": "1 recent report on conflict coverage originating from Ukraine.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Ukrainian",
+      "sources": [
+        {
+          "title": "Rubio believes that Russia and Ukraine are not yet ready to conclude an agreement to end the war",
+          "url": "https://www.ukrinform.ua/rubric-polytics/4197168-rubio-vvazae-so-rosia-ta-ukraina-poki-ne-gotovi-uklasti-ugodu-pro-zaversenna-vijni.html",
+          "domain": "ukrinform.ua"
+        }
+      ],
+      "id": 11
+    },
+    {
+      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges just and lasting peace",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Europe",
+      "place": "Italy",
+      "lat": 41.9,
+      "lng": 14.8,
+      "desc": "1 recent report on conflict coverage originating from Italy.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Italian",
+      "sources": [
+        {
+          "title": "Pope welcomes Christmas ceasefires for Ukraine, urges just and lasting peace",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/20/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+          "domain": "internazionale.it"
+        }
+      ],
+      "id": 12
+    },
+    {
+      "title": "In Kharkiv , Some People collective keeps culture alive despite war – Ghanamma . com",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Africa",
+      "place": "Ghana",
+      "lat": 7.9,
+      "lng": 1.2000000000000002,
+      "desc": "1 recent report on conflict coverage originating from Ghana.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "In Kharkiv , Some People collective keeps culture alive despite war – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/20/in-kharkiv-some-people-collective-keeps-culture-alive-despite-war-3/",
+          "domain": "ghanamma.com"
+        }
+      ],
+      "id": 13
+    },
+    {
+      "title": "Export Controls Become the Biggest Variable for AI: NVIDIA's Board of Directors Faces Scrutiny from Congress - CFi.CN China Finance Online",
+      "category": "Sanctions",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 35.9,
+      "lng": 102,
+      "desc": "1 recent report on sanctions coverage originating from China.",
+      "markets": [
+        "FX",
+        "Commodities",
+        "Banks"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "Export Controls Become the Biggest Variable for AI: NVIDIA's Board of Directors Faces Scrutiny from Congress - CFi.CN China Finance Online",
+          "url": "http://www.cfi.net.cn/p20261220000418.html",
+          "domain": "cfi.net.cn"
+        }
+      ],
+      "id": 14
+    },
+    {
+      "title": "Yesterday, the reference price for 1,000 cubic meters of spot natural gas was 27,015 Turkish lira and 15 kurus.",
+      "category": "Energy",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Europe",
+      "place": "Turkey",
+      "lat": 40.5556349186104,
+      "lng": 33.6443650813896,
+      "desc": "1 recent report on energy coverage originating from Turkey.",
+      "markets": [
+        "Oil",
+        "Natural Gas",
+        "Energy"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Turkish",
+      "sources": [
+        {
+          "title": "Yesterday, the reference price for 1,000 cubic meters of spot natural gas was 27,015 Turkish lira and 15 kurus.",
+          "url": "https://www.haberler.com/ekonomi/spot-dogal-gazda-dun-1000-metrekupun-referans-20544045-haberi/",
+          "domain": "haberler.com"
+        }
+      ],
+      "id": 15
+    },
+    {
+      "title": "Iraq and Belgium: The Geography of Wars Where Rival Powers Intersect",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-20",
+      "region": "Middle East",
+      "place": "Iraq",
+      "lat": 33.2,
+      "lng": 45.900000000000006,
+      "desc": "1 recent report on conflict coverage originating from Iraq.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Arabic",
+      "sources": [
+        {
+          "title": "Iraq and Belgium: The Geography of Wars Where Rival Powers Intersect",
+          "url": "https://annabaa.org/arabic/reports/48367",
+          "domain": "annabaa.org"
+        }
+      ],
+      "id": 16
+    },
+    {
       "title": "Pyrenees - Atlantics.  My furniture moved: a magnitude 4 earthquake recorded near Pau",
       "category": "Disaster & Logistics",
       "severity": "Low",
@@ -369,7 +527,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
       "translated": true,
       "lang": "French",
       "sources": [
@@ -379,7 +537,203 @@
           "domain": "lejsl.com"
         }
       ],
-      "id": 11
+      "id": 17
+    },
+    {
+      "title": "Inflation has accelerated significantly: what to expect next, according to the National Bank Finance . ua",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Europe",
+      "place": "Ukraine",
+      "lat": 49.9556349186104,
+      "lng": 32.755634918610404,
+      "desc": "1 recent report on monetary policy coverage originating from Ukraine.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Ukrainian",
+      "sources": [
+        {
+          "title": "Inflation has accelerated significantly: what to expect next, according to the National Bank Finance . ua",
+          "url": "https://news.finance.ua/ua/inflyaciya-znachno-pryshvydshylasya-choho-ochikuvaty-dali-nacbank",
+          "domain": "news.finance.ua"
+        }
+      ],
+      "id": 18
+    },
+    {
+      "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Asia-Pacific",
+      "place": "India",
+      "lat": 23.955634918610404,
+      "lng": 80.25563491861041,
+      "desc": "1 recent report on monetary policy coverage originating from India.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+          "url": "https://www.prokerala.com/news/articles/a1850940.html",
+          "domain": "prokerala.com"
+        }
+      ],
+      "id": 19
+    },
+    {
+      "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Europe",
+      "place": "Spain",
+      "lat": 41.755634918610404,
+      "lng": -2.144365081389595,
+      "desc": "1 recent report on monetary policy coverage originating from Spain.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
+          "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
+          "domain": "diariovasco.com"
+        }
+      ],
+      "id": 20
+    },
+    {
+      "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "North America",
+      "place": "United States",
+      "lat": 39.5,
+      "lng": -96.2,
+      "desc": "1 recent report on conflict coverage originating from United States.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
+          "url": "https://www.gdnonline.com:443/Details/1416277",
+          "domain": "gdnonline.com"
+        }
+      ],
+      "id": 21
+    },
+    {
+      "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
+      "category": "Sanctions",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Latin America",
+      "place": "Venezuela",
+      "lat": 6.4,
+      "lng": -68.8,
+      "desc": "1 recent report on sanctions coverage originating from Venezuela.",
+      "markets": [
+        "FX",
+        "Commodities",
+        "Banks"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
+          "url": "https://confirmado.com.ve/la-ue-aprueba-su-vigesimo-segundo-paquete-de-sanciones-a-rusia-con-restricciones-al-deporte-y-las-criptomonedas/",
+          "domain": "confirmado.com.ve"
+        }
+      ],
+      "id": 22
+    },
+    {
+      "title": "Banco de la República raises interest rates to 12.50%: What does this mean for those with Term Deposit Certificates (CDTs)?",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Latin America",
+      "place": "Colombia",
+      "lat": 6.155634918610405,
+      "lng": -72.74436508138959,
+      "desc": "1 recent report on monetary policy coverage originating from Colombia.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Banco de la República raises interest rates to 12.50%: What does this mean for those with Term Deposit Certificates (CDTs)?",
+          "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626",
+          "domain": "portafolio.co"
+        }
+      ],
+      "id": 23
+    },
+    {
+      "title": "China expresses regret over the ceasefire monitoring and verification arrangements of the United Nations peacekeeping force in the Democrati",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 35.9,
+      "lng": 106.4,
+      "desc": "1 recent report on conflict coverage originating from China.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T17:45:11.219Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "China expresses regret over the ceasefire monitoring and verification arrangements of the United Nations peacekeeping force in the Democratic Republic of the Congo",
+          "url": "https://www.yangtse.com/news/txs/202612/t20261219_423927.html",
+          "domain": "yangtse.com"
+        }
+      ],
+      "id": 24
     },
     {
       "title": "Ecuador: Strong floods leave 11 dead and 12 missing",
@@ -407,7 +761,7 @@
           "domain": "albayan.ae"
         }
       ],
-      "id": 12
+      "id": 25
     },
     {
       "title": "Presidential 2027: Marine Le Pen and her lawyers ask the Court of Cassation to clarify her ineligibility before the election",
@@ -435,7 +789,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 13
+      "id": 26
     },
     {
       "title": "Powerful floods leave 11 dead , 12 missing in Ecuador",
@@ -463,63 +817,7 @@
           "domain": "freemalaysiatoday.com"
         }
       ],
-      "id": 14
-    },
-    {
-      "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Asia-Pacific",
-      "place": "India",
-      "lat": 23.955634918610404,
-      "lng": 80.25563491861041,
-      "desc": "1 recent report on monetary policy coverage originating from India.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
-          "url": "https://www.prokerala.com/news/articles/a1850940.html",
-          "domain": "prokerala.com"
-        }
-      ],
-      "id": 15
-    },
-    {
-      "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Europe",
-      "place": "Spain",
-      "lat": 41.755634918610404,
-      "lng": -2.144365081389595,
-      "desc": "1 recent report on monetary policy coverage originating from Spain.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
-          "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
-          "domain": "diariovasco.com"
-        }
-      ],
-      "id": 16
+      "id": 27
     },
     {
       "title": "Japan urges vigilance after magnitude 7.4 earthquake shakes Hokkaido",
@@ -547,35 +845,7 @@
           "domain": "antaranews.com"
         }
       ],
-      "id": 17
-    },
-    {
-      "title": "War with Russia?, by Manuel Castells",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Europe",
-      "place": "Spain",
-      "lat": 40.2,
-      "lng": -1.5,
-      "desc": "1 recent report on conflict coverage originating from Spain.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "War with Russia?, by Manuel Castells",
-          "url": "https://www.lavanguardia.com/opinion/20261219/11711822/guerra-rusia.html",
-          "domain": "lavanguardia.com"
-        }
-      ],
-      "id": 18
+      "id": 28
     },
     {
       "title": "Smiles in Miami: But where is Vietnam's tariff agreement?",
@@ -603,7 +873,7 @@
           "domain": "viettan.org"
         }
       ],
-      "id": 19
+      "id": 29
     },
     {
       "title": "Show CASA D ÁGUA portrays the 1953 flood in a free performance at Teatro Amazonas",
@@ -631,7 +901,7 @@
           "domain": "acritica.com"
         }
       ],
-      "id": 20
+      "id": 30
     },
     {
       "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? – Ghanamma . com",
@@ -659,7 +929,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 21
+      "id": 31
     },
     {
       "title": "The beginning of the Star Wars era in the US and China... China tests to intercept its own ballistic missile in space｜Dong-A Ilbo",
@@ -687,7 +957,7 @@
           "domain": "donga.com"
         }
       ],
-      "id": 22
+      "id": 32
     },
     {
       "title": "Kmart becomes latest victim of ongoing cyberattacks",
@@ -715,7 +985,7 @@
           "domain": "tenterfieldstar.com.au"
         }
       ],
-      "id": 23
+      "id": 33
     },
     {
       "title": "Ching Kai-chung declares war! He challenged Sun Derong, saying, \"If you have the ability, let your strength do the talking.\" He then exposed",
@@ -743,35 +1013,7 @@
           "domain": "news.tvbs.com.tw"
         }
       ],
-      "id": 24
-    },
-    {
-      "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Europe",
-      "place": "Ukraine",
-      "lat": 48.4,
-      "lng": 33.4,
-      "desc": "1 recent report on conflict coverage originating from Ukraine.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": true,
-      "lang": "Ukrainian",
-      "sources": [
-        {
-          "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
-          "url": "https://war.obozrevatel.com/ukr/section-war/news-na-ukryttya-skynuly-3-tonnu-aviabombu-ap-rozkryly-detali-ataky-rf-na-komyshuvakhu-shcho-zabrala-72-zhyttya-19-12-2026.html",
-          "domain": "war.obozrevatel.com"
-        }
-      ],
-      "id": 25
+      "id": 34
     },
     {
       "title": "ANP SUSPENDS BOARD MEETING WITHOUT CONSENSUS ON REVISION OF GAS PIPELINE TARIFFS",
@@ -799,35 +1041,7 @@
           "domain": "petronoticias.com.br"
         }
       ],
-      "id": 26
-    },
-    {
-      "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
-      "category": "Sanctions",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Latin America",
-      "place": "Venezuela",
-      "lat": 6.4,
-      "lng": -68.8,
-      "desc": "1 recent report on sanctions coverage originating from Venezuela.",
-      "markets": [
-        "FX",
-        "Commodities",
-        "Banks"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T12:29:14.515Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
-          "url": "https://confirmado.com.ve/la-ue-aprueba-su-vigesimo-segundo-paquete-de-sanciones-a-rusia-con-restricciones-al-deporte-y-las-criptomonedas/",
-          "domain": "confirmado.com.ve"
-        }
-      ],
-      "id": 27
+      "id": 35
     },
     {
       "title": "Between the dust and the silence: The anguishing search for survivors after the earthquakes in Venezuela continues",
@@ -855,7 +1069,7 @@
           "domain": "confirmado.com.ve"
         }
       ],
-      "id": 28
+      "id": 36
     },
     {
       "title": "Putin: Russians are concerned about the increase in housing and communal services tariffs",
@@ -883,7 +1097,7 @@
           "domain": "news.mail.ru"
         }
       ],
-      "id": 29
+      "id": 37
     },
     {
       "title": "APCE criticizes the increase in energy distribution tariffs from January 1, 2027 and asks ANRE to publish the investments made by operators",
@@ -911,7 +1125,7 @@
           "domain": "bursa.ro"
         }
       ],
-      "id": 30
+      "id": 38
     },
     {
       "title": "Banks hold firm on rate cut calls despite falling unemployment",
@@ -939,7 +1153,7 @@
           "domain": "theadviser.com.au"
         }
       ],
-      "id": 31
+      "id": 39
     },
     {
       "title": "Israeli defense-related companies were attacked, and hackers attempted to erase disk data with the malware RandReaper during the UEFI boot p",
@@ -967,7 +1181,7 @@
           "domain": "ithome.com.tw"
         }
       ],
-      "id": 32
+      "id": 40
     },
     {
       "title": "In global markets, all eyes are on the interest rate decisions of the ECB and BoE today.",
@@ -995,7 +1209,7 @@
           "domain": "gunes.com"
         }
       ],
-      "id": 33
+      "id": 41
     },
     {
       "title": "Asian stocks rally as AI trades roar back , central banks loom",
@@ -1023,7 +1237,7 @@
           "domain": "thestar.com.my"
         }
       ],
-      "id": 34
+      "id": 42
     },
     {
       "title": "The ECB towards an interest rate increase of 0.25%",
@@ -1051,7 +1265,7 @@
           "domain": "tg24.sky.it"
         }
       ],
-      "id": 35
+      "id": 43
     },
     {
       "title": "Britain reactivates emergency war manual by 2030",
@@ -1079,7 +1293,7 @@
           "domain": "kreiszeitung.de"
         }
       ],
-      "id": 36
+      "id": 44
     },
     {
       "title": "Harvest 2026: Wars that shake the world and transformations that make history",
@@ -1107,7 +1321,7 @@
           "domain": "hespress.com"
         }
       ],
-      "id": 37
+      "id": 45
     },
     {
       "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
@@ -1135,7 +1349,7 @@
           "domain": "bankingnews.gr"
         }
       ],
-      "id": 38
+      "id": 46
     },
     {
       "title": "US agrees to extend Trump tariff refunds for smaller importers",
@@ -1163,7 +1377,7 @@
           "domain": "taylorvilledailynews.com"
         }
       ],
-      "id": 39
+      "id": 47
     },
     {
       "title": "“Already crossed the red line”: in Germany they predicted the expansion of the war in 2027",
@@ -1191,7 +1405,7 @@
           "domain": "news.mail.ru"
         }
       ],
-      "id": 40
+      "id": 48
     },
     {
       "title": "Warhammer 40 , 000 : Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone",
@@ -1219,7 +1433,7 @@
           "domain": "kotaku.com"
         }
       ],
-      "id": 41
+      "id": 49
     },
     {
       "title": "A 7.2 magnitude earthquake struck northern Japan",
@@ -1247,7 +1461,7 @@
           "domain": "anroca.com.ar"
         }
       ],
-      "id": 42
+      "id": 50
     },
     {
       "title": "Gasoline prices today December 19, 2026: World oil prices inched up slightly",
@@ -1275,7 +1489,7 @@
           "domain": "baovanhoa.vn"
         }
       ],
-      "id": 43
+      "id": 51
     },
     {
       "title": "The Conversation | Miriam Kornblith: In 2027 we will be in an election year",
@@ -1303,7 +1517,7 @@
           "domain": "talcualdigital.com"
         }
       ],
-      "id": 44
+      "id": 52
     },
     {
       "title": "Magnitude 7.2 earthquake in Hokkaido! Japan Meteorological Agency warns: There may be a larger earthquake in the next week",
@@ -1331,7 +1545,7 @@
           "domain": "ettoday.net"
         }
       ],
-      "id": 45
+      "id": 53
     },
     {
       "title": "Government to pay 14 . 45 %, 15 . 25 % interest rate on re - opened 4 - year bond , 7 - year bond – Ghanamma . com",
@@ -1359,7 +1573,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 46
+      "id": 54
     },
     {
       "title": "Centre-right Salvini and the strategy of small pieces for the League to overtake Forza Italia in the political elections",
@@ -1387,7 +1601,7 @@
           "domain": "zazoom.it"
         }
       ],
-      "id": 47
+      "id": 55
     },
     {
       "title": "Ko Mei-lan Transitions from Medicine to Politics to Support Her Brother Ko Wen-je; The Blue-White Alliance and the Hsinchu Election Attract ",
@@ -1415,7 +1629,7 @@
           "domain": "news.ltn.com.tw"
         }
       ],
-      "id": 48
+      "id": 56
     },
     {
       "title": "War criminal wanted for 20 years captured",
@@ -1443,7 +1657,7 @@
           "domain": "star.com.tr"
         }
       ],
-      "id": 49
+      "id": 57
     }
   ]
 }
