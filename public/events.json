@@ -1,51 +1,8 @@
 {
-  "generatedAt": "2026-12-19T22:06:21.279Z",
+  "generatedAt": "2026-12-20T00:55:53.550Z",
   "schemaVersion": 2,
   "source": "GDELT DOC 2.0",
   "events": [
-    {
-      "title": "The central bank has raised interest rates and eased restrictions! Real Estate Agents: Good news for homebuyers looking to upgrade, but thes",
-      "category": "Monetary Policy",
-      "severity": "Medium",
-      "date": "2026-12-17",
-      "region": "Asia-Pacific",
-      "place": "Taiwan",
-      "lat": 25.255634918610404,
-      "lng": 122.5156349186104,
-      "desc": "5 recent reports on monetary policy coverage originating from Taiwan.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 5,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "The central bank has raised interest rates and eased restrictions! Real Estate Agents: Good news for homebuyers looking to upgrade, but these two groups will be affected | Financial News | Business and Economy",
-          "url": "https://udn.com/news/story/7239/9946676",
-          "domain": "udn.com"
-        },
-        {
-          "title": "The Central Bank ends its 10-month interest rate freeze with a quarter-point hike! Millions of mortgage holders are feeling the pinch – it's roughly equivalent to 120 cups of bubble tea a year for young people | Business and Finance",
-          "url": "https://www.setn.com/news/1957439",
-          "domain": "setn.com"
-        },
-        {
-          "title": "Central Bank Raises Interest Rates by Half a Point… Qiu Dasheng: The Weakening of the New Taiwan Dollar Is Key; Traditional Industries May Face Further Challenges | Financial News | Business and Economy",
-          "url": "https://udn.com/news/story/7239/9946688",
-          "domain": "udn.com"
-        },
-        {
-          "title": "The central bank has raised interest rates by half a percentage point after a gap of 10 quarters! A Comprehensive Look at the Four Major Impacts on People's Wallets | ETtoday Finance Cloud",
-          "url": "https://finance.ettoday.net/news/3290591",
-          "domain": "finance.ettoday.net"
-        }
-      ],
-      "id": 1
-    },
     {
       "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
       "category": "Conflict",
@@ -55,14 +12,14 @@
       "place": "United States",
       "lat": 39.5,
       "lng": -96.2,
-      "desc": "4 recent reports on conflict coverage originating from United States.",
+      "desc": "5 recent reports on conflict coverage originating from United States.",
       "markets": [
         "Defense",
         "Oil",
         "Gold"
       ],
-      "count": 4,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "count": 5,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -87,7 +44,7 @@
           "domain": "933thedrive.com"
         }
       ],
-      "id": 2
+      "id": 1
     },
     {
       "title": "M3 . 6 earthquake strikes near Las Tablas , Panama",
@@ -105,7 +62,7 @@
         "Insurance"
       ],
       "count": 3,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -125,83 +82,83 @@
           "domain": "cedarnews.net"
         }
       ],
+      "id": 2
+    },
+    {
+      "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
+      "category": "Conflict",
+      "severity": "Medium",
+      "date": "2026-12-19",
+      "region": "Europe",
+      "place": "Ukraine",
+      "lat": 48.4,
+      "lng": 33.4,
+      "desc": "3 recent reports on conflict coverage originating from Ukraine.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 3,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Ukrainian",
+      "sources": [
+        {
+          "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
+          "url": "https://war.obozrevatel.com/ukr/section-war/news-na-ukryttya-skynuly-3-tonnu-aviabombu-ap-rozkryly-detali-ataky-rf-na-komyshuvakhu-shcho-zabrala-72-zhyttya-19-12-2026.html",
+          "domain": "war.obozrevatel.com"
+        },
+        {
+          "title": "The first deportation of Ukrainians from Germany during the war years: who was forcibly returned to their homeland",
+          "url": "https://focus.ua/voennye-novosti/778589-pervaya-deportaciya-ukraincev-iz-germanii-za-gody-voyny-kogo-prinuditelno-vernuli-na-rodinu",
+          "domain": "focus.ua"
+        },
+        {
+          "title": "Trump encourages Putin to continue the war against Ukraine, - The Atlantic",
+          "url": "https://regionews.ua/ukr/news/politics/1797500094-tramp-zaohochue-putina-prodovzhuvati-viynu-proti-ukrayini-the-atlantic",
+          "domain": "regionews.ua"
+        }
+      ],
       "id": 3
     },
     {
-      "title": "Taiwan's Central Bank Raises Interest Rates by Half a Percentage Point, Eases Four Major Housing Market Restrictions | Central Bank | Select",
+      "title": "The central bank has raised interest rates and eased restrictions! Real Estate Agents: Good news for homebuyers looking to upgrade, but thes",
       "category": "Monetary Policy",
       "severity": "Medium",
       "date": "2026-12-17",
       "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 37.4556349186104,
-      "lng": 105.75563491861041,
-      "desc": "3 recent reports on monetary policy coverage originating from China.",
+      "place": "Taiwan",
+      "lat": 25.255634918610404,
+      "lng": 122.5156349186104,
+      "desc": "3 recent reports on monetary policy coverage originating from Taiwan.",
       "markets": [
         "Bonds",
         "FX",
         "Equities"
       ],
       "count": 3,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Chinese",
       "sources": [
         {
-          "title": "Taiwan's Central Bank Raises Interest Rates by Half a Percentage Point, Eases Four Major Housing Market Restrictions | Central Bank | Selective Credit Controls",
-          "url": "https://www.ntdtv.com/b5/2026/12/17/a104159921.html",
-          "domain": "ntdtv.com"
+          "title": "The central bank has raised interest rates and eased restrictions! Real Estate Agents: Good news for homebuyers looking to upgrade, but these two groups will be affected | Financial News | Business and Economy",
+          "url": "https://udn.com/news/story/7239/9946676",
+          "domain": "udn.com"
         },
         {
-          "title": "It’s about raising interest rates! Big news is coming overseas _ Stock Market News _ Market _ CICC Online",
-          "url": "https://sc.stock.cnfol.com/gushiyaowen/20261217/32449117.shtml",
-          "domain": "sc.stock.cnfol.com"
+          "title": "The Central Bank ends its 10-month interest rate freeze with a quarter-point hike! Millions of mortgage holders are feeling the pinch – it's roughly equivalent to 120 cups of bubble tea a year for young people | Business and Finance",
+          "url": "https://www.setn.com/news/1957439",
+          "domain": "setn.com"
         },
         {
-          "title": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
-          "url": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
-          "domain": "morningstar.com"
+          "title": "Central Bank Raises Interest Rates by Half a Point… Qiu Dasheng: The Weakening of the New Taiwan Dollar Is Key; Traditional Industries May Face Further Challenges | Financial News | Business and Economy",
+          "url": "https://udn.com/news/story/7239/9946688",
+          "domain": "udn.com"
         }
       ],
       "id": 4
-    },
-    {
-      "title": "Norway - Central bank keeps interest rates unchanged at 4.5% - Warns of inflationary hikes",
-      "category": "Monetary Policy",
-      "severity": "Medium",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 40.6556349186104,
-      "lng": 23.355634918610406,
-      "desc": "3 recent reports on monetary policy coverage originating from Greece.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 3,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Norway - Central bank keeps interest rates unchanged at 4.5% - Warns of inflationary hikes",
-          "url": "https://www.bankingnews.gr/diethni/articles/917652/norbegia-e-kentrike-trapeza-diaterese-ta-epitokia-ametableta-sto-4-5-proeidopoiese-gia-auxeseis-logo-plethorismou",
-          "domain": "bankingnews.gr"
-        },
-        {
-          "title": "What is \"new\" about the ECB's interest rate hikes?",
-          "url": "https://www.newsit.gr/blogs/oikonoklastika/ti-neo-fernei-i-ayksisi-epitokion-apo-tin-ekt/4849762/",
-          "domain": "newsit.gr"
-        },
-        {
-          "title": "Norway - Central bank keeps interest rates unchanged at 4.5% - Warns of inflationary hikes",
-          "url": "https://www.bankingnews.gr/diethni/articles/917652/norbegia-e-kentrike-trapeza-diaterese-ta-epitokia-ametableta-sto-4-5-proeidopoiese-gia-auxeseis-logo-plethorismou%20title=",
-          "domain": "bankingnews.gr"
-        }
-      ],
-      "id": 5
     },
     {
       "title": "Earthquake Saturday morning in an unusual area of ​​Romania. It was felt in six cities",
@@ -219,7 +176,7 @@
         "Insurance"
       ],
       "count": 2,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Romanian",
       "sources": [
@@ -234,7 +191,7 @@
           "domain": "mediafax.ro"
         }
       ],
-      "id": 6
+      "id": 5
     },
     {
       "title": "Putin in the interest rate trap: Russia's economic problems are growing",
@@ -252,7 +209,7 @@
         "Equities"
       ],
       "count": 2,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "German",
       "sources": [
@@ -267,7 +224,7 @@
           "domain": "stock-world.de"
         }
       ],
-      "id": 7
+      "id": 6
     },
     {
       "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
@@ -285,7 +242,7 @@
         "Bonds"
       ],
       "count": 2,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -300,7 +257,106 @@
           "domain": "mymotherlode.com"
         }
       ],
+      "id": 7
+    },
+    {
+      "title": "Competitive industry central to unlocking trade deal potential",
+      "category": "Trade & Tariffs",
+      "severity": "Low",
+      "date": "2026-12-19",
+      "region": "Asia-Pacific",
+      "place": "India",
+      "lat": 24.599999999999998,
+      "lng": 78.7,
+      "desc": "2 recent reports on trade & tariffs coverage originating from India.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Industrials"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Competitive industry central to unlocking trade deal potential",
+          "url": "https://www.hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
+          "domain": "hindustantimes.com"
+        },
+        {
+          "title": "  India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
+          "domain": "economictimes.indiatimes.com"
+        }
+      ],
       "id": 8
+    },
+    {
+      "title": "Taiwan's Central Bank Raises Interest Rates by Half a Percentage Point, Eases Four Major Housing Market Restrictions | Central Bank | Select",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 37.4556349186104,
+      "lng": 105.75563491861041,
+      "desc": "2 recent reports on monetary policy coverage originating from China.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "Taiwan's Central Bank Raises Interest Rates by Half a Percentage Point, Eases Four Major Housing Market Restrictions | Central Bank | Selective Credit Controls",
+          "url": "https://www.ntdtv.com/b5/2026/12/17/a104159921.html",
+          "domain": "ntdtv.com"
+        },
+        {
+          "title": "It’s about raising interest rates! Big news is coming overseas _ Stock Market News _ Market _ CICC Online",
+          "url": "https://sc.stock.cnfol.com/gushiyaowen/20261217/32449117.shtml",
+          "domain": "sc.stock.cnfol.com"
+        }
+      ],
+      "id": 9
+    },
+    {
+      "title": "Norway - Central bank keeps interest rates unchanged at 4.5% - Warns of inflationary hikes",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 40.6556349186104,
+      "lng": 23.355634918610406,
+      "desc": "2 recent reports on monetary policy coverage originating from Greece.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Greek",
+      "sources": [
+        {
+          "title": "Norway - Central bank keeps interest rates unchanged at 4.5% - Warns of inflationary hikes",
+          "url": "https://www.bankingnews.gr/diethni/articles/917652/norbegia-e-kentrike-trapeza-diaterese-ta-epitokia-ametableta-sto-4-5-proeidopoiese-gia-auxeseis-logo-plethorismou",
+          "domain": "bankingnews.gr"
+        },
+        {
+          "title": "What is \"new\" about the ECB's interest rate hikes?",
+          "url": "https://www.newsit.gr/blogs/oikonoklastika/ti-neo-fernei-i-ayksisi-epitokion-apo-tin-ekt/4849762/",
+          "domain": "newsit.gr"
+        }
+      ],
+      "id": 10
     },
     {
       "title": "Sorin Grindeanu announces that he proposed to Prime Minister Luca Niculescu the indexation of child allowances with the inflation rate of 7.",
@@ -318,7 +374,7 @@
         "Equities"
       ],
       "count": 2,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Romanian",
       "sources": [
@@ -333,40 +389,7 @@
           "domain": "antena3.ro"
         }
       ],
-      "id": 9
-    },
-    {
-      "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 37.5443650813896,
-      "lng": 20.244365081389596,
-      "desc": "2 recent reports on elections coverage originating from Greece.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
-          "url": "https://www.bankingnews.gr/politiki/articles/917653/explosive-backstage-maneuvering-secret-mitsotakis-machinations-to-change-the-electoral-law-at-the-eleventh-hour-for-the-second-ballot",
-          "domain": "bankingnews.gr"
-        },
-        {
-          "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
-          "url": "https://www.bankingnews.gr/politiki/articles/917653/explosive-backstage-maneuvering-secret-mitsotakis-machinations-to-change-the-electoral-law-at-the-eleventh-hour-for-the-second-ballot%20title=",
-          "domain": "bankingnews.gr"
-        }
-      ],
-      "id": 10
+      "id": 11
     },
     {
       "title": "Oil prices rise: Brent at $88 due to tanker attacks in the Gulf",
@@ -399,7 +422,7 @@
           "domain": "cyprusnews.eu"
         }
       ],
-      "id": 11
+      "id": 12
     },
     {
       "title": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
@@ -432,7 +455,7 @@
           "domain": "aol.co.uk"
         }
       ],
-      "id": 12
+      "id": 13
     },
     {
       "title": "Fux's decision on Deltan's diploma is a new episode in the war of individual decisions between STF ministers; understand",
@@ -465,7 +488,7 @@
           "domain": "surgiu.com.br"
         }
       ],
-      "id": 13
+      "id": 14
     },
     {
       "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
@@ -498,7 +521,7 @@
           "domain": "news3lv.com"
         }
       ],
-      "id": 14
+      "id": 15
     },
     {
       "title": "Pyrenees - Atlantics.  My furniture moved: a magnitude 4 earthquake recorded near Pau",
@@ -516,7 +539,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "French",
       "sources": [
@@ -526,7 +549,7 @@
           "domain": "lejsl.com"
         }
       ],
-      "id": 15
+      "id": 16
     },
     {
       "title": "Ecuador: Strong floods leave 11 dead and 12 missing",
@@ -544,7 +567,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Arabic",
       "sources": [
@@ -554,7 +577,7 @@
           "domain": "albayan.ae"
         }
       ],
-      "id": 16
+      "id": 17
     },
     {
       "title": "Presidential 2027: Marine Le Pen and her lawyers ask the Court of Cassation to clarify her ineligibility before the election",
@@ -572,7 +595,7 @@
         "Bonds"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "French",
       "sources": [
@@ -582,7 +605,7 @@
           "domain": "cedarnews.net"
         }
       ],
-      "id": 17
+      "id": 18
     },
     {
       "title": "Powerful floods leave 11 dead , 12 missing in Ecuador",
@@ -600,7 +623,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -610,7 +633,7 @@
           "domain": "freemalaysiatoday.com"
         }
       ],
-      "id": 18
+      "id": 19
     },
     {
       "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
@@ -628,7 +651,7 @@
         "Equities"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -638,7 +661,7 @@
           "domain": "prokerala.com"
         }
       ],
-      "id": 19
+      "id": 20
     },
     {
       "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
@@ -656,7 +679,7 @@
         "Equities"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Spanish",
       "sources": [
@@ -666,7 +689,7 @@
           "domain": "diariovasco.com"
         }
       ],
-      "id": 20
+      "id": 21
     },
     {
       "title": "Japan urges vigilance after magnitude 7.4 earthquake shakes Hokkaido",
@@ -684,7 +707,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Indonesian",
       "sources": [
@@ -694,7 +717,7 @@
           "domain": "antaranews.com"
         }
       ],
-      "id": 21
+      "id": 22
     },
     {
       "title": "War with Russia?, by Manuel Castells",
@@ -712,7 +735,7 @@
         "Gold"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Spanish",
       "sources": [
@@ -722,7 +745,7 @@
           "domain": "lavanguardia.com"
         }
       ],
-      "id": 22
+      "id": 23
     },
     {
       "title": "Smiles in Miami: But where is Vietnam's tariff agreement?",
@@ -740,7 +763,7 @@
         "Industrials"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Vietnamese",
       "sources": [
@@ -750,7 +773,7 @@
           "domain": "viettan.org"
         }
       ],
-      "id": 23
+      "id": 24
     },
     {
       "title": "Show CASA D ÁGUA portrays the 1953 flood in a free performance at Teatro Amazonas",
@@ -768,7 +791,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Portuguese",
       "sources": [
@@ -778,7 +801,7 @@
           "domain": "acritica.com"
         }
       ],
-      "id": 24
+      "id": 25
     },
     {
       "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? – Ghanamma . com",
@@ -796,7 +819,7 @@
         "Equities"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -806,7 +829,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 25
+      "id": 26
     },
     {
       "title": "The beginning of the Star Wars era in the US and China... China tests to intercept its own ballistic missile in space｜Dong-A Ilbo",
@@ -824,7 +847,7 @@
         "Gold"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Korean",
       "sources": [
@@ -834,7 +857,7 @@
           "domain": "donga.com"
         }
       ],
-      "id": 26
+      "id": 27
     },
     {
       "title": "Kmart becomes latest victim of ongoing cyberattacks",
@@ -852,7 +875,7 @@
         "Equities"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
@@ -862,7 +885,7 @@
           "domain": "tenterfieldstar.com.au"
         }
       ],
-      "id": 27
+      "id": 28
     },
     {
       "title": "Ching Kai-chung declares war! He challenged Sun Derong, saying, \"If you have the ability, let your strength do the talking.\" He then exposed",
@@ -880,7 +903,7 @@
         "Gold"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Chinese",
       "sources": [
@@ -888,34 +911,6 @@
           "title": "Ching Kai-chung declares war! He challenged Sun Derong, saying, \"If you have the ability, let your strength do the talking.\" He then exposed scandalous details about job-stealing.",
           "url": "https://news.tvbs.com.tw/entertainment/variety/4067451",
           "domain": "news.tvbs.com.tw"
-        }
-      ],
-      "id": 28
-    },
-    {
-      "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Europe",
-      "place": "Ukraine",
-      "lat": 48.4,
-      "lng": 33.4,
-      "desc": "1 recent report on conflict coverage originating from Ukraine.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
-      "translated": true,
-      "lang": "Ukrainian",
-      "sources": [
-        {
-          "title": "Komyshuvakha - AP recreated the attack of the Russian Federation on the school, which took 72 lives - what is known about the bombs",
-          "url": "https://war.obozrevatel.com/ukr/section-war/news-na-ukryttya-skynuly-3-tonnu-aviabombu-ap-rozkryly-detali-ataky-rf-na-komyshuvakhu-shcho-zabrala-72-zhyttya-19-12-2026.html",
-          "domain": "war.obozrevatel.com"
         }
       ],
       "id": 29
@@ -936,7 +931,7 @@
         "Industrials"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Portuguese",
       "sources": [
@@ -964,7 +959,7 @@
         "Banks"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Spanish",
       "sources": [
@@ -992,7 +987,7 @@
         "Insurance"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T22:06:21.279Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": true,
       "lang": "Spanish",
       "sources": [
@@ -1005,32 +1000,284 @@
       "id": 32
     },
     {
-      "title": "  India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
+      "title": "Putin: Russians are concerned about the increase in housing and communal services tariffs",
       "category": "Trade & Tariffs",
       "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Asia-Pacific",
-      "place": "India",
-      "lat": 24.599999999999998,
-      "lng": 78.7,
-      "desc": "1 recent report on trade & tariffs coverage originating from India.",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Russia",
+      "lat": 63.7,
+      "lng": 90,
+      "desc": "1 recent report on trade & tariffs coverage originating from Russia.",
       "markets": [
         "Equities",
         "FX",
         "Industrials"
       ],
       "count": 1,
-      "fetchedAt": "2026-12-19T07:52:28.069Z",
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Russian",
+      "sources": [
+        {
+          "title": "Putin: Russians are concerned about the increase in housing and communal services tariffs",
+          "url": "https://news.mail.ru/economics/73511436/",
+          "domain": "news.mail.ru"
+        }
+      ],
+      "id": 33
+    },
+    {
+      "title": "APCE criticizes the increase in energy distribution tariffs from January 1, 2027 and asks ANRE to publish the investments made by operators",
+      "category": "Trade & Tariffs",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Romania",
+      "lat": 48.1,
+      "lng": 24.97,
+      "desc": "1 recent report on trade & tariffs coverage originating from Romania.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Industrials"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Romanian",
+      "sources": [
+        {
+          "title": "APCE criticizes the increase in energy distribution tariffs from January 1, 2027 and asks ANRE to publish the investments made by operators",
+          "url": "https://www.bursa.ro/apce-critica-majorarea-tarifelor-de-distributie-a-energiei-de-la-1-ianuarie-2027-si-cere-anre-sa-publice-investitiile-realizate-de-operatori-86074164",
+          "domain": "bursa.ro"
+        }
+      ],
+      "id": 34
+    },
+    {
+      "title": "Banks hold firm on rate cut calls despite falling unemployment",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Asia-Pacific",
+      "place": "Australia",
+      "lat": -23.744365081389596,
+      "lng": 135.3556349186104,
+      "desc": "1 recent report on monetary policy coverage originating from Australia.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
       "translated": false,
       "lang": null,
       "sources": [
         {
-          "title": "  India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
-          "domain": "economictimes.indiatimes.com"
+          "title": "Banks hold firm on rate cut calls despite falling unemployment",
+          "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment",
+          "domain": "theadviser.com.au"
         }
       ],
-      "id": 33
+      "id": 35
+    },
+    {
+      "title": "Israeli defense-related companies were attacked, and hackers attempted to erase disk data with the malware RandReaper during the UEFI boot p",
+      "category": "Cyber & Security",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Asia-Pacific",
+      "place": "Taiwan",
+      "lat": 21.5,
+      "lng": 120.96,
+      "desc": "1 recent report on cyber & security coverage originating from Taiwan.",
+      "markets": [
+        "Tech",
+        "Cybersecurity",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "Israeli defense-related companies were attacked, and hackers attempted to erase disk data with the malware RandReaper during the UEFI boot phase.",
+          "url": "https://www.ithome.com.tw/news/181445",
+          "domain": "ithome.com.tw"
+        }
+      ],
+      "id": 36
+    },
+    {
+      "title": "In global markets, all eyes are on the interest rate decisions of the ECB and BoE today.",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Turkey",
+      "lat": 40.5556349186104,
+      "lng": 36.755634918610404,
+      "desc": "1 recent report on monetary policy coverage originating from Turkey.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Turkish",
+      "sources": [
+        {
+          "title": "In global markets, all eyes are on the interest rate decisions of the ECB and BoE today.",
+          "url": "https://www.gunes.com/ekonomi/kuresel-piyasalarda-gozler-bugun-ecb-ve-boenin-faiz-kararlarina-cevrildi-17-aralik-2026-persembe-1231545",
+          "domain": "gunes.com"
+        }
+      ],
+      "id": 37
+    },
+    {
+      "title": "Asian stocks rally as AI trades roar back , central banks loom",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Asia-Pacific",
+      "place": "Malaysia",
+      "lat": 5.755634918610404,
+      "lng": 103.53563491861041,
+      "desc": "1 recent report on monetary policy coverage originating from Malaysia.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Asian stocks rally as AI trades roar back , central banks loom",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+          "domain": "thestar.com.my"
+        }
+      ],
+      "id": 38
+    },
+    {
+      "title": "The ECB towards an interest rate increase of 0.25%",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Italy",
+      "lat": 43.4556349186104,
+      "lng": 14.155634918610405,
+      "desc": "1 recent report on monetary policy coverage originating from Italy.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Italian",
+      "sources": [
+        {
+          "title": "The ECB towards an interest rate increase of 0.25%",
+          "url": "https://tg24.sky.it/economia/2026/12/17/tassi-bce-lagarde-oggi",
+          "domain": "tg24.sky.it"
+        }
+      ],
+      "id": 39
+    },
+    {
+      "title": "Britain reactivates emergency war manual by 2030",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 51.2,
+      "lng": 12.600000000000001,
+      "desc": "1 recent report on conflict coverage originating from Germany.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Britain reactivates emergency war manual by 2030",
+          "url": "https://www.kreiszeitung.de/politik/grossbritannien-reaktiviert-kriegshandbuch-fuer-ernstfall-bis-2030-zr-94643246.html",
+          "domain": "kreiszeitung.de"
+        }
+      ],
+      "id": 40
+    },
+    {
+      "title": "Harvest 2026: Wars that shake the world and transformations that make history",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Africa",
+      "place": "Morocco",
+      "lat": 31.8,
+      "lng": -4.8999999999999995,
+      "desc": "1 recent report on conflict coverage originating from Morocco.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": true,
+      "lang": "Arabic",
+      "sources": [
+        {
+          "title": "Harvest 2026: Wars that shake the world and transformations that make history",
+          "url": "https://www.hespress.com/%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D8%AD%D8%B1%D9%88%D8%A8-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%AA-1857194.html",
+          "domain": "hespress.com"
+        }
+      ],
+      "id": 41
+    },
+    {
+      "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-12-17",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 37.5443650813896,
+      "lng": 20.244365081389596,
+      "desc": "1 recent report on elections coverage originating from Greece.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-20T00:55:53.550Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
+          "url": "https://www.bankingnews.gr/politiki/articles/917653/explosive-backstage-maneuvering-secret-mitsotakis-machinations-to-change-the-electoral-law-at-the-eleventh-hour-for-the-second-ballot",
+          "domain": "bankingnews.gr"
+        }
+      ],
+      "id": 42
     },
     {
       "title": "US agrees to extend Trump tariff refunds for smaller importers",
@@ -1058,7 +1305,7 @@
           "domain": "taylorvilledailynews.com"
         }
       ],
-      "id": 34
+      "id": 43
     },
     {
       "title": "“Already crossed the red line”: in Germany they predicted the expansion of the war in 2027",
@@ -1086,7 +1333,7 @@
           "domain": "news.mail.ru"
         }
       ],
-      "id": 35
+      "id": 44
     },
     {
       "title": "Warhammer 40 , 000 : Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone",
@@ -1114,7 +1361,7 @@
           "domain": "kotaku.com"
         }
       ],
-      "id": 36
+      "id": 45
     },
     {
       "title": "A 7.2 magnitude earthquake struck northern Japan",
@@ -1142,7 +1389,7 @@
           "domain": "anroca.com.ar"
         }
       ],
-      "id": 37
+      "id": 46
     },
     {
       "title": "Gasoline prices today December 19, 2026: World oil prices inched up slightly",
@@ -1170,7 +1417,7 @@
           "domain": "baovanhoa.vn"
         }
       ],
-      "id": 38
+      "id": 47
     },
     {
       "title": "The Conversation | Miriam Kornblith: In 2027 we will be in an election year",
@@ -1198,7 +1445,7 @@
           "domain": "talcualdigital.com"
         }
       ],
-      "id": 39
+      "id": 48
     },
     {
       "title": "Magnitude 7.2 earthquake in Hokkaido! Japan Meteorological Agency warns: There may be a larger earthquake in the next week",
@@ -1226,7 +1473,7 @@
           "domain": "ettoday.net"
         }
       ],
-      "id": 40
+      "id": 49
     },
     {
       "title": "Government to pay 14 . 45 %, 15 . 25 % interest rate on re - opened 4 - year bond , 7 - year bond – Ghanamma . com",
@@ -1254,7 +1501,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 41
+      "id": 50
     },
     {
       "title": "Centre-right Salvini and the strategy of small pieces for the League to overtake Forza Italia in the political elections",
@@ -1282,7 +1529,7 @@
           "domain": "zazoom.it"
         }
       ],
-      "id": 42
+      "id": 51
     },
     {
       "title": "Ko Mei-lan Transitions from Medicine to Politics to Support Her Brother Ko Wen-je; The Blue-White Alliance and the Hsinchu Election Attract ",
@@ -1310,7 +1557,7 @@
           "domain": "news.ltn.com.tw"
         }
       ],
-      "id": 43
+      "id": 52
     },
     {
       "title": "War criminal wanted for 20 years captured",
@@ -1336,258 +1583,6 @@
           "title": "War criminal wanted for 20 years captured",
           "url": "https://www.star.com.tr/dunya/20-yildir-aranan-savas-suclusu-yakalandi-haber-2060553/",
           "domain": "star.com.tr"
-        }
-      ],
-      "id": 44
-    },
-    {
-      "title": "Putin: Russians are concerned about the increase in housing and communal services tariffs",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Russia",
-      "lat": 63.7,
-      "lng": 90,
-      "desc": "1 recent report on trade & tariffs coverage originating from Russia.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Russian",
-      "sources": [
-        {
-          "title": "Putin: Russians are concerned about the increase in housing and communal services tariffs",
-          "url": "https://news.mail.ru/economics/73511436/",
-          "domain": "news.mail.ru"
-        }
-      ],
-      "id": 45
-    },
-    {
-      "title": "APCE criticizes the increase in energy distribution tariffs from January 1, 2027 and asks ANRE to publish the investments made by operators",
-      "category": "Trade & Tariffs",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Romania",
-      "lat": 48.1,
-      "lng": 24.97,
-      "desc": "1 recent report on trade & tariffs coverage originating from Romania.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Industrials"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Romanian",
-      "sources": [
-        {
-          "title": "APCE criticizes the increase in energy distribution tariffs from January 1, 2027 and asks ANRE to publish the investments made by operators",
-          "url": "https://www.bursa.ro/apce-critica-majorarea-tarifelor-de-distributie-a-energiei-de-la-1-ianuarie-2027-si-cere-anre-sa-publice-investitiile-realizate-de-operatori-86074164",
-          "domain": "bursa.ro"
-        }
-      ],
-      "id": 46
-    },
-    {
-      "title": "Banks hold firm on rate cut calls despite falling unemployment",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Asia-Pacific",
-      "place": "Australia",
-      "lat": -23.744365081389596,
-      "lng": 135.3556349186104,
-      "desc": "1 recent report on monetary policy coverage originating from Australia.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Banks hold firm on rate cut calls despite falling unemployment",
-          "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment",
-          "domain": "theadviser.com.au"
-        }
-      ],
-      "id": 47
-    },
-    {
-      "title": "Israeli defense-related companies were attacked, and hackers attempted to erase disk data with the malware RandReaper during the UEFI boot p",
-      "category": "Cyber & Security",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Asia-Pacific",
-      "place": "Taiwan",
-      "lat": 21.5,
-      "lng": 120.96,
-      "desc": "1 recent report on cyber & security coverage originating from Taiwan.",
-      "markets": [
-        "Tech",
-        "Cybersecurity",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "Israeli defense-related companies were attacked, and hackers attempted to erase disk data with the malware RandReaper during the UEFI boot phase.",
-          "url": "https://www.ithome.com.tw/news/181445",
-          "domain": "ithome.com.tw"
-        }
-      ],
-      "id": 48
-    },
-    {
-      "title": "In global markets, all eyes are on the interest rate decisions of the ECB and BoE today.",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Turkey",
-      "lat": 40.5556349186104,
-      "lng": 36.755634918610404,
-      "desc": "1 recent report on monetary policy coverage originating from Turkey.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Turkish",
-      "sources": [
-        {
-          "title": "In global markets, all eyes are on the interest rate decisions of the ECB and BoE today.",
-          "url": "https://www.gunes.com/ekonomi/kuresel-piyasalarda-gozler-bugun-ecb-ve-boenin-faiz-kararlarina-cevrildi-17-aralik-2026-persembe-1231545",
-          "domain": "gunes.com"
-        }
-      ],
-      "id": 49
-    },
-    {
-      "title": "Asian stocks rally as AI trades roar back , central banks loom",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Asia-Pacific",
-      "place": "Malaysia",
-      "lat": 5.755634918610404,
-      "lng": 103.53563491861041,
-      "desc": "1 recent report on monetary policy coverage originating from Malaysia.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Asian stocks rally as AI trades roar back , central banks loom",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
-          "domain": "thestar.com.my"
-        }
-      ],
-      "id": 50
-    },
-    {
-      "title": "The ECB towards an interest rate increase of 0.25%",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Italy",
-      "lat": 43.4556349186104,
-      "lng": 14.155634918610405,
-      "desc": "1 recent report on monetary policy coverage originating from Italy.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Italian",
-      "sources": [
-        {
-          "title": "The ECB towards an interest rate increase of 0.25%",
-          "url": "https://tg24.sky.it/economia/2026/12/17/tassi-bce-lagarde-oggi",
-          "domain": "tg24.sky.it"
-        }
-      ],
-      "id": 51
-    },
-    {
-      "title": "Britain reactivates emergency war manual by 2030",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 51.2,
-      "lng": 12.600000000000001,
-      "desc": "1 recent report on conflict coverage originating from Germany.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "Britain reactivates emergency war manual by 2030",
-          "url": "https://www.kreiszeitung.de/politik/grossbritannien-reaktiviert-kriegshandbuch-fuer-ernstfall-bis-2030-zr-94643246.html",
-          "domain": "kreiszeitung.de"
-        }
-      ],
-      "id": 52
-    },
-    {
-      "title": "Harvest 2026: Wars that shake the world and transformations that make history",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-17",
-      "region": "Africa",
-      "place": "Morocco",
-      "lat": 31.8,
-      "lng": -4.8999999999999995,
-      "desc": "1 recent report on conflict coverage originating from Morocco.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-18T22:46:11.252Z",
-      "translated": true,
-      "lang": "Arabic",
-      "sources": [
-        {
-          "title": "Harvest 2026: Wars that shake the world and transformations that make history",
-          "url": "https://www.hespress.com/%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D8%AD%D8%B1%D9%88%D8%A8-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%AA-1857194.html",
-          "domain": "hespress.com"
         }
       ],
       "id": 53
