@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:32:36.799Z",
+  "generatedAt": "2026-12-22T07:31:05.923Z",
   "schemaVersion": 2,
   "source": "GDELT DOC 2.0",
   "events": [
@@ -90,49 +90,6 @@
       "id": 2
     },
     {
-      "title": "Joseph Rogers killed in shooting , Cypress , Texas - area home invasion ; Scotty Lyon charged with murder",
-      "category": "Conflict",
-      "severity": "Medium",
-      "date": "2026-12-21",
-      "region": "North America",
-      "place": "United States",
-      "lat": 39.5,
-      "lng": -96.2,
-      "desc": "4 recent reports on conflict coverage originating from United States.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 4,
-      "fetchedAt": "2026-12-22T00:32:36.799Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Joseph Rogers killed in shooting , Cypress , Texas - area home invasion ; Scotty Lyon charged with murder",
-          "url": "https://abc7news.com/story/joseph-rogers-killed-shooting-cypress-texas-area-home-invasion-scotty-lyon-charged-murder/20185680/",
-          "domain": "abc7news.com"
-        },
-        {
-          "title": "Joseph Rogers killed in shooting , Cypress , Texas - area home invasion ; Scotty Lyon charged with murder",
-          "url": "https://abc7.com/story/joseph-rogers-killed-shooting-cypress-texas-area-home-invasion-scotty-lyon-charged-murder/20185680/",
-          "domain": "abc7.com"
-        },
-        {
-          "title": "So , When Does the Smart Prediction - Market Money Think We Invade Cuba ? ",
-          "url": "https://www.jezebel.com/us-cuba-invasion-prediction-markets-miguel-diaz-canel-threats-trump-rubio-soldier-convicted-polymarket-venezuela",
-          "domain": "jezebel.com"
-        },
-        {
-          "title": "US House adopts ban on prediction markets for war and terrorism",
-          "url": "https://www.marinecorpstimes.com/news/pentagon-congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
-          "domain": "marinecorpstimes.com"
-        }
-      ],
-      "id": 3
-    },
-    {
       "title": "Another earthquake in Van! The earthquake was also felt in surrounding provinces",
       "category": "Disaster & Logistics",
       "severity": "Medium",
@@ -173,7 +130,7 @@
           "domain": "haberler.com"
         }
       ],
-      "id": 4
+      "id": 3
     },
     {
       "title": "Funds for municipalities and regions to strengthen preparedness for crisis and war",
@@ -211,7 +168,7 @@
           "domain": "nyheter24.se"
         }
       ],
-      "id": 5
+      "id": 4
     },
     {
       "title": "Dates for the 2027 presidential election: the polls finally brought forward? The hypothesis is strengthening... The detailed calendar",
@@ -249,7 +206,106 @@
           "domain": "republicain-lorrain.fr"
         }
       ],
+      "id": 5
+    },
+    {
+      "title": "Joe 24: The dollar maintains its strength ahead of the release of US inflation data",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "place": "Jordan",
+      "lat": 32.1556349186104,
+      "lng": 37.755634918610404,
+      "desc": "2 recent reports on monetary policy coverage originating from Jordan.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Arabic",
+      "sources": [
+        {
+          "title": "Joe 24: The dollar maintains its strength ahead of the release of US inflation data",
+          "url": "https://jo24.net/article/586794",
+          "domain": "jo24.net"
+        },
+        {
+          "title": "Joe 24: Expectations of a US interest rate hike drop gold to its lowest level in 3 weeks",
+          "url": "https://jo24.net/article/586793",
+          "domain": "jo24.net"
+        }
+      ],
       "id": 6
+    },
+    {
+      "title": "2027 elections : Tinubu guarantees prosperity as Shettima , Wike , Yari , others seek continuity",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Africa",
+      "place": "Nigeria",
+      "lat": 7.544365081389595,
+      "lng": 7.144365081389594,
+      "desc": "2 recent reports on elections coverage originating from Nigeria.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "2027 elections : Tinubu guarantees prosperity as Shettima , Wike , Yari , others seek continuity",
+          "url": "https://blueprint.ng/2027-elections-tinubu-guarantees-prosperity-as-shettima-wike-yari-others-seek-continuity/",
+          "domain": "blueprint.ng"
+        },
+        {
+          "title": "Enugu Health Workers Endorse Mbah , Tinubu for Re - election",
+          "url": "https://blueprint.ng/enugu-health-workers-back-mbah-tinubus-re-election-bid/",
+          "domain": "blueprint.ng"
+        }
+      ],
+      "id": 7
+    },
+    {
+      "title": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "North America",
+      "place": "United States",
+      "lat": 39.5,
+      "lng": -96.2,
+      "desc": "2 recent reports on conflict coverage originating from United States.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 2,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
+          "url": "https://www.wmtw.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
+          "domain": "wmtw.com"
+        },
+        {
+          "title": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
+          "url": "https://www.wapt.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
+          "domain": "wapt.com"
+        }
+      ],
+      "id": 8
     },
     {
       "title": "The probability of a Federal Reserve rate hike in January exceeds 80%. The dollar's upward momentum paused on Monday, with a slight decline.",
@@ -282,7 +338,7 @@
           "domain": "cna.com.tw"
         }
       ],
-      "id": 7
+      "id": 9
     },
     {
       "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
@@ -315,7 +371,7 @@
           "domain": "autospies.com"
         }
       ],
-      "id": 8
+      "id": 10
     },
     {
       "title": "[Gold / Oil] Oil prices rise as investors monitor attacks in the Middle East… Gold prices hit a three-week low on expectations of U.S. inter",
@@ -348,7 +404,7 @@
           "domain": "newspim.com"
         }
       ],
-      "id": 9
+      "id": 11
     },
     {
       "title": "VooDoo , beloved penguin who survived Hurricane Katrina , dies at 35 at Audubon Aquarium",
@@ -381,7 +437,7 @@
           "domain": "kicks99.com"
         }
       ],
-      "id": 10
+      "id": 12
     },
     {
       "title": "Russia spoke out about lifting US sanctions before the agreement on Ukraine",
@@ -414,7 +470,7 @@
           "domain": "russiatoday.ru"
         }
       ],
-      "id": 11
+      "id": 13
     },
     {
       "title": "Australia Home Affairs hit by cyber incident as wave of attacks disrupt Woolworths and Aldi",
@@ -447,7 +503,7 @@
           "domain": "caribbeanherald.com"
         }
       ],
-      "id": 12
+      "id": 14
     },
     {
       "title": "Big blow to AAP before Punjab elections: Tarn Taran MLA Harmeet...",
@@ -480,40 +536,7 @@
           "domain": "newindianexpress.com"
         }
       ],
-      "id": 13
-    },
-    {
-      "title": "War in Ukraine - Train traffic over Crimea - Bridge partially resumed",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Europe",
-      "place": "Germany",
-      "lat": 51.2,
-      "lng": 12.600000000000001,
-      "desc": "2 recent reports on conflict coverage originating from Germany.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": true,
-      "lang": "German",
-      "sources": [
-        {
-          "title": "War in Ukraine - Train traffic over Crimea - Bridge partially resumed",
-          "url": "https://www.deutschlandfunk.de/zugverkehr-ueber-krim-bruecke-teilweise-wieder-aufgenommen-100.html",
-          "domain": "deutschlandfunk.de"
-        },
-        {
-          "title": "Dradenau: “That was an emotional moment for us – the new power plant feeds district heating into the network for the first time",
-          "url": "https://www.welt.de/regionales/hamburg/article6b290e17cb4650fa248aca28/dradenau-das-war-ein-emotionaler-moment-fuer-uns-neues-kraftwerk-speist-erstmals-fernwaerme-ins-netz-ein.html",
-          "domain": "welt.de"
-        }
-      ],
-      "id": 14
+      "id": 15
     },
     {
       "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
@@ -546,7 +569,7 @@
           "domain": "businesstoday.in"
         }
       ],
-      "id": 15
+      "id": 16
     },
     {
       "title": "Daily Express: Britons called the police over an alleged invasion by Russian troops",
@@ -577,39 +600,6 @@
           "title": "The British were alarmed, mistaking a military reenactment for a \"Russian invasion\"",
           "url": "https://news.mail.ru/society/73548417/",
           "domain": "news.mail.ru"
-        }
-      ],
-      "id": 16
-    },
-    {
-      "title": "Pope  Truce between Russia and Ukraine opens the way to a ceasefire for lasting peace",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-20",
-      "region": "Europe",
-      "place": "Italy",
-      "lat": 41.9,
-      "lng": 14.8,
-      "desc": "2 recent reports on conflict coverage originating from Italy.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 2,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": true,
-      "lang": "Italian",
-      "sources": [
-        {
-          "title": "Pope  Truce between Russia and Ukraine opens the way to a ceasefire for lasting peace",
-          "url": "https://www.sassuolo2000.it/2026/12/20/papa-tregua-tra-russia-e-ucraina-apra-a-un-cessate-il-fuoco-per-pace-duratura/",
-          "domain": "sassuolo2000.it"
-        },
-        {
-          "title": "The real numbers behind Russia's insane invasion of Ukraine | Russia has already lost 1.7 million soldiers, either dead or wounded",
-          "url": "https://www.zazoom.it/2026-12-20/i-veri-numeri-della-folle-invasione-dellucraina-la-russia-ha-gia-perso-17-milioni-di-soldati-tra-morti-e-feriti/20082674/",
-          "domain": "zazoom.it"
         }
       ],
       "id": 17
@@ -714,6 +704,566 @@
       "id": 20
     },
     {
+      "title": "This day in weather history - December 22: From the floods in Athens to −69.6°C in Greenland",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 37.5443650813896,
+      "lng": 23.355634918610406,
+      "desc": "1 recent report on disaster & logistics coverage originating from Greece.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Greek",
+      "sources": [
+        {
+          "title": "This day in weather history - December 22: From the floods in Athens to −69.6°C in Greenland",
+          "url": "https://www.newsbomb.gr/kairos/story/1784810/kolydas-o-kairos-san-simera-apo-tis-plimmyres-tis-athinas-stous-69-6-c-tis-groilandias",
+          "domain": "newsbomb.gr"
+        }
+      ],
+      "id": 21
+    },
+    {
+      "title": "War in Ukraine towards the Christmas truce: interactive maps of the disputed territories",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Italy",
+      "lat": 41.9,
+      "lng": 14.8,
+      "desc": "1 recent report on conflict coverage originating from Italy.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Italian",
+      "sources": [
+        {
+          "title": "War in Ukraine towards the Christmas truce: interactive maps of the disputed territories",
+          "url": "https://www.quotidiano.net/esteri/guerra-ucraina-mappa-oc42itng",
+          "domain": "quotidiano.net"
+        }
+      ],
+      "id": 22
+    },
+    {
+      "title": "A report from the State Attorney's Office annuls the election of the UIMP rector despite the Board of Trustees",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Spain",
+      "lat": 38.6443650813896,
+      "lng": -5.255634918610405,
+      "desc": "1 recent report on elections coverage originating from Spain.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "A report from the State Attorney's Office annuls the election of the UIMP rector despite the Board of Trustees",
+          "url": "https://www.eldiariomontanes.es/cantabria/informe-abogacia-estado-anula-eleccion-rectora-uimp-20261222071057-nt.html",
+          "domain": "eldiariomontanes.es"
+        }
+      ],
+      "id": 23
+    },
+    {
+      "title": "Cyberattacks in Australia: “opportunistic” criminals involved, a feared second wave",
+      "category": "Cyber & Security",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "France",
+      "lat": 44.4,
+      "lng": 2.1999999999999997,
+      "desc": "1 recent report on cyber & security coverage originating from France.",
+      "markets": [
+        "Tech",
+        "Cybersecurity",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "French",
+      "sources": [
+        {
+          "title": "Cyberattacks in Australia: “opportunistic” criminals involved, a feared second wave",
+          "url": "https://www.franceguyane.fr/actualite/international/cyberattaques-en-australie-des-criminels-opportunistes-en-cause-une-deuxieme-vague-redoutee-1103838.php",
+          "domain": "franceguyane.fr"
+        }
+      ],
+      "id": 24
+    },
+    {
+      "title": "Sudan Inflation Hits 49 %, Food Prices Double",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Latin America",
+      "place": "Brazil",
+      "lat": -12.644365081389594,
+      "lng": -50.3443650813896,
+      "desc": "1 recent report on monetary policy coverage originating from Brazil.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Sudan Inflation Hits 49 %, Food Prices Double",
+          "url": "https://www.riotimesonline.com/sudan-inflation-49-percent-november-food-prices-double/",
+          "domain": "riotimesonline.com"
+        }
+      ],
+      "id": 25
+    },
+    {
+      "title": "Sánchez's political war against the Supreme Court increases the options of annulling the pardon for the former prosecutor",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Spain",
+      "lat": 40.2,
+      "lng": -1.5,
+      "desc": "1 recent report on conflict coverage originating from Spain.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Spanish",
+      "sources": [
+        {
+          "title": "Sánchez's political war against the Supreme Court increases the options of annulling the pardon for the former prosecutor",
+          "url": "https://www.vozpopuli.com/tribunales/la-guerra-politica-de-sanchez-contra-el-supremo-aumenta-las-opciones-de-anular-el-indulto-al-exfiscal.html",
+          "domain": "vozpopuli.com"
+        }
+      ],
+      "id": 26
+    },
+    {
+      "title": "Gold falls to its lowest level in 3 weeks amid expectations of a US interest rate hike",
+      "category": "Monetary Policy",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Africa",
+      "place": "Libya",
+      "lat": 27.855634918610406,
+      "lng": 18.755634918610404,
+      "desc": "1 recent report on monetary policy coverage originating from Libya.",
+      "markets": [
+        "Bonds",
+        "FX",
+        "Equities"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Arabic",
+      "sources": [
+        {
+          "title": "Gold falls to its lowest level in 3 weeks amid expectations of a US interest rate hike",
+          "url": "https://akhbarlibya24.net/2026/12/22/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%B1%D9%81%D8%B9",
+          "domain": "akhbarlibya24.net"
+        }
+      ],
+      "id": 27
+    },
+    {
+      "title": "RBA on tenterhooks about the effect of housing and war",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Asia-Pacific",
+      "place": "Australia",
+      "lat": -25.3,
+      "lng": 136,
+      "desc": "1 recent report on conflict coverage originating from Australia.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "RBA on tenterhooks about the effect of housing and war",
+          "url": "https://www.juneesoutherncross.com.au/story/9413195/rba-on-tenterhooks-about-the-effect-of-housing-and-war/",
+          "domain": "juneesoutherncross.com.au"
+        }
+      ],
+      "id": 28
+    },
+    {
+      "title": "Earthquake tremors in Karnataka, panic in three districts; people coming out of their homes",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Asia-Pacific",
+      "place": "India",
+      "lat": 20.844365081389594,
+      "lng": 80.25563491861041,
+      "desc": "1 recent report on disaster & logistics coverage originating from India.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Hindi",
+      "sources": [
+        {
+          "title": "Earthquake tremors in Karnataka, panic in three districts; people coming out of their homes",
+          "url": "https://www.tarunmitra.in/state/earthquake-tremors-in-karnataka-panic-in-three-districts-people-came/article-177797",
+          "domain": "tarunmitra.in"
+        }
+      ],
+      "id": 29
+    },
+    {
+      "title": "They told me to make an ad, but the contract was signed 6 months later? Five advertising agencies sanctioned",
+      "category": "Sanctions",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Asia-Pacific",
+      "place": "South Korea",
+      "lat": 35.9,
+      "lng": 125.6,
+      "desc": "1 recent report on sanctions coverage originating from South Korea.",
+      "markets": [
+        "FX",
+        "Commodities",
+        "Banks"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Korean",
+      "sources": [
+        {
+          "title": "They told me to make an ad, but the contract was signed 6 months later? Five advertising agencies sanctioned",
+          "url": "https://biz.heraldcorp.com/article/10977392",
+          "domain": "biz.heraldcorp.com"
+        }
+      ],
+      "id": 30
+    },
+    {
+      "title": "Appeals court rejects Trump bid to block Peltola Senate win – NBC Connecticut",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "North America",
+      "place": "United States",
+      "lat": 37.9443650813896,
+      "lng": -99.95563491861041,
+      "desc": "1 recent report on elections coverage originating from United States.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Appeals court rejects Trump bid to block Peltola Senate win – NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/elections/appeals-court-dismisses-trump-administration-lawsuit-peltola-alaska-senate-win/3807768/",
+          "domain": "nbcconnecticut.com"
+        }
+      ],
+      "id": 31
+    },
+    {
+      "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+      "category": "Energy",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "North America",
+      "place": "United States",
+      "lat": 41.0556349186104,
+      "lng": -99.95563491861041,
+      "desc": "1 recent report on energy coverage originating from United States.",
+      "markets": [
+        "Oil",
+        "Natural Gas",
+        "Energy"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+          "domain": "oilprice.com"
+        }
+      ],
+      "id": 32
+    },
+    {
+      "title": "Oil prices decline as Saudi exports rise and risks in the Strait of Hormuz persist",
+      "category": "Energy",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Africa",
+      "place": "Libya",
+      "lat": 27.855634918610406,
+      "lng": 15.644365081389594,
+      "desc": "1 recent report on energy coverage originating from Libya.",
+      "markets": [
+        "Oil",
+        "Natural Gas",
+        "Energy"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Arabic",
+      "sources": [
+        {
+          "title": "Oil prices decline as Saudi exports rise and risks in the Strait of Hormuz persist",
+          "url": "https://akhbarlibya24.net/2026/12/22/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88",
+          "domain": "akhbarlibya24.net"
+        }
+      ],
+      "id": 33
+    },
+    {
+      "title": "Merz: Explosion in Serbia probably has something to do with the war in Ukraine",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Germany",
+      "lat": 51.2,
+      "lng": 12.600000000000001,
+      "desc": "1 recent report on conflict coverage originating from Germany.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "German",
+      "sources": [
+        {
+          "title": "Merz: Explosion in Serbia probably has something to do with the war in Ukraine",
+          "url": "https://www.antenne.de/nachrichten/welt/merz-explosion-in-serbien-hat-wohl-mit-ukraine-krieg-zu-tun",
+          "domain": "antenne.de"
+        }
+      ],
+      "id": 34
+    },
+    {
+      "title": "Workington M & S Foodhall plans see flood objection withdrawn",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "United Kingdom",
+      "lat": 52.44436508138959,
+      "lng": -0.44436508138959563,
+      "desc": "1 recent report on disaster & logistics coverage originating from United Kingdom.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "Workington M & S Foodhall plans see flood objection withdrawn",
+          "url": "https://www.newsandstar.co.uk/news/26835371.workington-m-s-foodhall-plans-see-flood-objection-withdrawn/",
+          "domain": "newsandstar.co.uk"
+        }
+      ],
+      "id": 35
+    },
+    {
+      "title": "The Standing Committee of the Political Bureau of the CPC Central Committee held a meeting to study and deploy earthquake relief work in Hui",
+      "category": "Disaster & Logistics",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 34.3443650813896,
+      "lng": 105.75563491861041,
+      "desc": "1 recent report on disaster & logistics coverage originating from China.",
+      "markets": [
+        "Shipping",
+        "Commodities",
+        "Insurance"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "The Standing Committee of the Political Bureau of the CPC Central Committee held a meeting to study and deploy earthquake relief work in Huining, Gansu. General Secretary of the CPC Central Committee Xi Jinping presided over the meeting",
+          "url": "https://www.tmtpost.com/nictation/8249123.html",
+          "domain": "tmtpost.com"
+        }
+      ],
+      "id": 36
+    },
+    {
+      "title": "War and Civil Liberties",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Middle East",
+      "place": "Iran",
+      "lat": 32.4,
+      "lng": 55.900000000000006,
+      "desc": "1 recent report on conflict coverage originating from Iran.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": false,
+      "lang": null,
+      "sources": [
+        {
+          "title": "War and Civil Liberties",
+          "url": "http://www.iranherald.com/news/279517864/war-and-civil-liberties",
+          "domain": "iranherald.com"
+        }
+      ],
+      "id": 37
+    },
+    {
+      "title": "Light tariff from January 1, 2027 Money",
+      "category": "Trade & Tariffs",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Ukraine",
+      "lat": 50.6,
+      "lng": 31.2,
+      "desc": "1 recent report on trade & tariffs coverage originating from Ukraine.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Industrials"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Ukrainian",
+      "sources": [
+        {
+          "title": "Light tariff from January 1, 2027 Money",
+          "url": "https://tsn.ua/groshi/ukrayintsiam-vid-1-sichnia-vstanovyly-taryf-na-svitlo-skilky-dovedetsia-platyty-3249555.html",
+          "domain": "tsn.ua"
+        }
+      ],
+      "id": 38
+    },
+    {
+      "title": "Does the Duterte family still have a chance in the 2028 general election? Retreating to Davao for a long-term battle _ Military Channel _ Ch",
+      "category": "Elections",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Asia-Pacific",
+      "place": "China",
+      "lat": 34.3443650813896,
+      "lng": 102.6443650813896,
+      "desc": "1 recent report on elections coverage originating from China.",
+      "markets": [
+        "Equities",
+        "FX",
+        "Bonds"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Chinese",
+      "sources": [
+        {
+          "title": "Does the Duterte family still have a chance in the 2028 general election? Retreating to Davao for a long-term battle _ Military Channel _ China.com",
+          "url": "https://military.china.com/news/13004177/20261222/50071845.html",
+          "domain": "military.china.com"
+        }
+      ],
+      "id": 39
+    },
+    {
+      "title": "The \"war\" of the ice: What are China, Russia and the USA looking for in Antarctica?",
+      "category": "Conflict",
+      "severity": "Low",
+      "date": "2026-12-22",
+      "region": "Europe",
+      "place": "Greece",
+      "lat": 39.1,
+      "lng": 24,
+      "desc": "1 recent report on conflict coverage originating from Greece.",
+      "markets": [
+        "Defense",
+        "Oil",
+        "Gold"
+      ],
+      "count": 1,
+      "fetchedAt": "2026-12-22T07:31:05.923Z",
+      "translated": true,
+      "lang": "Greek",
+      "sources": [
+        {
+          "title": "The \"war\" of the ice: What are China, Russia and the USA looking for in Antarctica?",
+          "url": "https://www.newsbomb.gr/kosmos/story/1784862/o-polemos-ton-pagon-ti-psaxnoun-kina-rosia-kai-ipa-stin-antarktiki",
+          "domain": "newsbomb.gr"
+        }
+      ],
+      "id": 40
+    },
+    {
       "title": "The Crimean Bridge attacked again by Ukraine before the Christmas ceasefire - The bridge's place is at the bottom of the Black Sea",
       "category": "Conflict",
       "severity": "Low",
@@ -739,7 +1289,7 @@
           "domain": "crisana.ro"
         }
       ],
-      "id": 21
+      "id": 41
     },
     {
       "title": "US House adopts bill to ban prediction market betting on war , terrorism",
@@ -767,7 +1317,7 @@
           "domain": "jpost.com"
         }
       ],
-      "id": 22
+      "id": 42
     },
     {
       "title": "Microsoft warns that AI makes cyberattacks easier and cheaper",
@@ -795,35 +1345,7 @@
           "domain": "infobae.com"
         }
       ],
-      "id": 23
-    },
-    {
-      "title": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "North America",
-      "place": "United States",
-      "lat": 37.9443650813896,
-      "lng": -99.95563491861041,
-      "desc": "1 recent report on elections coverage originating from United States.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-22T00:32:36.799Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
-          "url": "https://www.wsiu.org/politics-elections/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
-          "domain": "wsiu.org"
-        }
-      ],
-      "id": 24
+      "id": 43
     },
     {
       "title": "The Prime Minister of Greenland has prepared an invasion contingency plan",
@@ -851,7 +1373,7 @@
           "domain": "lb.ua"
         }
       ],
-      "id": 25
+      "id": 44
     },
     {
       "title": "Recap 2026 : Gulf war nearly triples LNG bunker prices before late - year retreat | Hellenic Shipping News Worldwide",
@@ -879,63 +1401,7 @@
           "domain": "hellenicshippingnews.com"
         }
       ],
-      "id": 26
-    },
-    {
-      "title": "The U.S. tightens export controls on semiconductors to China… Semiconductor index weakens [Morning News Delivery]",
-      "category": "Sanctions",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Asia-Pacific",
-      "place": "South Korea",
-      "lat": 35.9,
-      "lng": 125.6,
-      "desc": "1 recent report on sanctions coverage originating from South Korea.",
-      "markets": [
-        "FX",
-        "Commodities",
-        "Banks"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-22T00:32:36.799Z",
-      "translated": true,
-      "lang": "Korean",
-      "sources": [
-        {
-          "title": "The U.S. tightens export controls on semiconductors to China… Semiconductor index weakens [Morning News Delivery]",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02551846645681144&mediaCodeNo=257",
-          "domain": "edaily.co.kr"
-        }
-      ],
-      "id": 27
-    },
-    {
-      "title": "Policy Continuity On The Ballot : Why Nigeria January 2027 Election Is Testing Foreign Investors",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Africa",
-      "place": "Nigeria",
-      "lat": 7.544365081389595,
-      "lng": 7.144365081389594,
-      "desc": "1 recent report on elections coverage originating from Nigeria.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-22T00:32:36.799Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "Policy Continuity On The Ballot : Why Nigeria January 2027 Election Is Testing Foreign Investors",
-          "url": "https://naija247news.com/policy-continuity-on-the-ballot-why-nigerias-january-2027-election-is-testing-foreign-investors/",
-          "domain": "naija247news.com"
-        }
-      ],
-      "id": 28
+      "id": 45
     },
     {
       "title": "Oil prices, which rose due to the first war, will now rise due to hopes of peace.",
@@ -963,7 +1429,7 @@
           "domain": "deshbandhu.co.in"
         }
       ],
-      "id": 29
+      "id": 46
     },
     {
       "title": "LPR has been on hold for 19 consecutive months. Is it expected to cut interest rates next year?",
@@ -991,7 +1457,7 @@
           "domain": "163.com"
         }
       ],
-      "id": 30
+      "id": 47
     },
     {
       "title": "With the exception of the BoE, the world's leading central banks raised interest rates in December",
@@ -1019,7 +1485,7 @@
           "domain": "profitline.hu"
         }
       ],
-      "id": 31
+      "id": 48
     },
     {
       "title": "France FM enters Gaza briefly , first for a foreign minister since war | World",
@@ -1047,7 +1513,7 @@
           "domain": "en.ammonnews.net"
         }
       ],
-      "id": 32
+      "id": 49
     },
     {
       "title": "The Central Bank will complicate the issuance of loans secured by mortgage housing",
@@ -1075,7 +1541,7 @@
           "domain": "bfm.ru"
         }
       ],
-      "id": 33
+      "id": 50
     },
     {
       "title": "TRE / AL will carry out an audit of electronic voting in the Piaçabuçu supplementary election",
@@ -1103,7 +1569,7 @@
           "domain": "tribunahoje.com"
         }
       ],
-      "id": 34
+      "id": 51
     },
     {
       "title": "STF will analyze limits against war of decisions between ministers",
@@ -1131,63 +1597,7 @@
           "domain": "veja.abril.com.br"
         }
       ],
-      "id": 35
-    },
-    {
-      "title": "NIO Li Bin talks about supply chain differentiation: Chip and battery companies make money, but traditional supply chain companies have more",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 34.3443650813896,
-      "lng": 105.75563491861041,
-      "desc": "1 recent report on disaster & logistics coverage originating from China.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "NIO Li Bin talks about supply chain differentiation: Chip and battery companies make money, but traditional supply chain companies have more difficulty",
-          "url": "https://www.163.com/dy/article/LEMPG0JT0512B07B.html",
-          "domain": "163.com"
-        }
-      ],
-      "id": 36
-    },
-    {
-      "title": "Israel : Lieberman accuses Netanyahu of leading the country into civil war",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 39.1,
-      "lng": 24,
-      "desc": "1 recent report on conflict coverage originating from Greece.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Israel : Lieberman accuses Netanyahu of leading the country into civil war",
-          "url": "https://www.sbctv.gr/2026/12/%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B7-%CE%B2%CE%B9%CE%B1-11/",
-          "domain": "sbctv.gr"
-        }
-      ],
-      "id": 37
+      "id": 52
     },
     {
       "title": "Monreal supports the TEPJF and the INE towards the 2027 elections",
@@ -1215,7 +1625,7 @@
           "domain": "elarsenal.net"
         }
       ],
-      "id": 38
+      "id": 53
     },
     {
       "title": "Dominican parties accelerate movements towards 2028 elections",
@@ -1243,7 +1653,7 @@
           "domain": "prensa-latina.cu"
         }
       ],
-      "id": 39
+      "id": 54
     },
     {
       "title": "The Wars of the United States - In the Name of Freedom (History): Monday, 21. 12th, 1:35 p.m., ZDFinfo",
@@ -1271,7 +1681,7 @@
           "domain": "tele.at"
         }
       ],
-      "id": 40
+      "id": 55
     },
     {
       "title": "ECB : Pereira sees higher-than-expected rise in inflation",
@@ -1299,7 +1709,7 @@
           "domain": "sbctv.gr"
         }
       ],
-      "id": 41
+      "id": 56
     },
     {
       "title": "Water pipeline breakthrough in Kyiv on December 21: what is known about the flood in the Dnieper region",
@@ -1327,7 +1737,7 @@
           "domain": "iz.ru"
         }
       ],
-      "id": 42
+      "id": 57
     },
     {
       "title": "China's central bank keeps interest rates steady",
@@ -1355,35 +1765,7 @@
           "domain": "haberaktuel.com"
         }
       ],
-      "id": 43
-    },
-    {
-      "title": "US households using natural gas expected to spend less on heat this winter , government forecasts",
-      "category": "Energy",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "North America",
-      "place": "United States",
-      "lat": 41.0556349186104,
-      "lng": -99.95563491861041,
-      "desc": "1 recent report on energy coverage originating from United States.",
-      "markets": [
-        "Oil",
-        "Natural Gas",
-        "Energy"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": false,
-      "lang": null,
-      "sources": [
-        {
-          "title": "US households using natural gas expected to spend less on heat this winter , government forecasts",
-          "url": "https://www.mysuncoast.com/2026/12/21/us-households-using-natural-gas-expected-spend-less-heat-this-winter-government-forecasts/",
-          "domain": "mysuncoast.com"
-        }
-      ],
-      "id": 44
+      "id": 58
     },
     {
       "title": "Mahama warns NDC : Good performance alone wont win elections ; learn to defeat  jandam  – Ghanamma . com",
@@ -1411,7 +1793,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 45
+      "id": 59
     },
     {
       "title": "Gold rises on softer greenback ahead of key US inflation data",
@@ -1439,35 +1821,7 @@
           "domain": "businesstimes.com.sg"
         }
       ],
-      "id": 46
-    },
-    {
-      "title": "Is Ukraine's Ambassador to the UK, Valeriy Zaluzhnyi, resigning to run for president? Zelensky's Office: Communication with the President is",
-      "category": "Elections",
-      "severity": "Low",
-      "date": "2026-12-21",
-      "region": "Asia-Pacific",
-      "place": "China",
-      "lat": 34.3443650813896,
-      "lng": 102.6443650813896,
-      "desc": "1 recent report on elections coverage originating from China.",
-      "markets": [
-        "Equities",
-        "FX",
-        "Bonds"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-21T17:54:10.763Z",
-      "translated": true,
-      "lang": "Chinese",
-      "sources": [
-        {
-          "title": "Is Ukraine's Ambassador to the UK, Valeriy Zaluzhnyi, resigning to run for president? Zelensky's Office: Communication with the President is Essential as Potential Election Rivals Emerge _ Military Channel _ China.com",
-          "url": "https://military.china.com/news/13004177/20261221/50068111.html",
-          "domain": "military.china.com"
-        }
-      ],
-      "id": 47
+      "id": 60
     },
     {
       "title": "Attacks in the Middle East have sent oil prices soaring",
@@ -1495,7 +1849,7 @@
           "domain": "bigpara.hurriyet.com.tr"
         }
       ],
-      "id": 48
+      "id": 61
     },
     {
       "title": "OIC condemns continued Israeli violations of Gaza ceasefire",
@@ -1523,7 +1877,7 @@
           "domain": "sana.sy"
         }
       ],
-      "id": 49
+      "id": 62
     },
     {
       "title": "Taxes doubled in 3 years... Is the increase in tax collection paving the way for a new wave of inflation in Egypt?",
@@ -1551,7 +1905,7 @@
           "domain": "fj-p.com"
         }
       ],
-      "id": 50
+      "id": 63
     },
     {
       "title": "According to a Russian expert, Kyiv needs a ceasefire for troop rotation",
@@ -1579,7 +1933,7 @@
           "domain": "magyarhirlap.hu"
         }
       ],
-      "id": 51
+      "id": 64
     },
     {
       "title": "2027 Elections without PASO primaries: Dates and why Patricia Bullrich and Axel Kicillof depend on their leadership",
@@ -1607,7 +1961,7 @@
           "domain": "rionegro.com.ar"
         }
       ],
-      "id": 52
+      "id": 65
     },
     {
       "title": "The EHF confirms that it will apply the EU sanctions package and that Russia will not participate in European competitions",
@@ -1635,35 +1989,7 @@
           "domain": "europapress.es"
         }
       ],
-      "id": 53
-    },
-    {
-      "title": "The Pope welcomes the Christmas ceasefire in Ukraine with hope and calls for the weapons to truly fall silent",
-      "category": "Conflict",
-      "severity": "Low",
-      "date": "2026-12-20",
-      "region": "Europe",
-      "place": "Spain",
-      "lat": 40.2,
-      "lng": -1.5,
-      "desc": "1 recent report on conflict coverage originating from Spain.",
-      "markets": [
-        "Defense",
-        "Oil",
-        "Gold"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-21T07:18:01.997Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "The Pope welcomes the Christmas ceasefire in Ukraine with hope and calls for the weapons to truly fall silent",
-          "url": "https://www.europapress.es/sociedad/noticia-papa-recibe-esperanza-alto-fuego-navideno-ucrania-pide-callen-verdaderamente-armas-20261220123919.html",
-          "domain": "europapress.es"
-        }
-      ],
-      "id": 54
+      "id": 66
     },
     {
       "title": "In Kharkiv , Some People collective keeps culture alive despite war – Ghanamma . com",
@@ -1691,7 +2017,7 @@
           "domain": "ghanamma.com"
         }
       ],
-      "id": 55
+      "id": 67
     },
     {
       "title": "Export Controls Become the Biggest Variable for AI: NVIDIA's Board of Directors Faces Scrutiny from Congress - CFi.CN China Finance Online",
@@ -1719,7 +2045,7 @@
           "domain": "cfi.net.cn"
         }
       ],
-      "id": 56
+      "id": 68
     },
     {
       "title": "Iraq and Belgium: The Geography of Wars Where Rival Powers Intersect",
@@ -1747,7 +2073,7 @@
           "domain": "annabaa.org"
         }
       ],
-      "id": 57
+      "id": 69
     },
     {
       "title": "Pyrenees - Atlantics.  My furniture moved: a magnitude 4 earthquake recorded near Pau",
@@ -1775,7 +2101,7 @@
           "domain": "lejsl.com"
         }
       ],
-      "id": 58
+      "id": 70
     },
     {
       "title": "Inflation has accelerated significantly: what to expect next, according to the National Bank Finance . ua",
@@ -1803,7 +2129,7 @@
           "domain": "news.finance.ua"
         }
       ],
-      "id": 59
+      "id": 71
     },
     {
       "title": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
@@ -1831,7 +2157,7 @@
           "domain": "prokerala.com"
         }
       ],
-      "id": 60
+      "id": 72
     },
     {
       "title": "The Bank of Spain improves its inflation forecast, but worsens its deficit, public debt and unemployment forecast",
@@ -1859,7 +2185,7 @@
           "domain": "diariovasco.com"
         }
       ],
-      "id": 61
+      "id": 73
     },
     {
       "title": "Slipped towards Enns – Earthquake at Cosmó – Appearance? Knoll jokes on Ö3",
@@ -1887,7 +2213,7 @@
           "domain": "heute.at"
         }
       ],
-      "id": 62
+      "id": 74
     },
     {
       "title": "Cyberattacks disrupt government websites , online services in Australia , Libya",
@@ -1915,35 +2241,7 @@
           "domain": "aa.com.tr"
         }
       ],
-      "id": 63
-    },
-    {
-      "title": "Turkey: Residents on the streets in -14 degrees Celsius after the 5.7-magnitude earthquake",
-      "category": "Disaster & Logistics",
-      "severity": "Low",
-      "date": "2026-12-20",
-      "region": "Europe",
-      "place": "Greece",
-      "lat": 37.5443650813896,
-      "lng": 23.355634918610406,
-      "desc": "1 recent report on disaster & logistics coverage originating from Greece.",
-      "markets": [
-        "Shipping",
-        "Commodities",
-        "Insurance"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T21:35:02.657Z",
-      "translated": true,
-      "lang": "Greek",
-      "sources": [
-        {
-          "title": "Turkey: Residents on the streets in -14 degrees Celsius after the 5.7-magnitude earthquake",
-          "url": "https://www.madata.gr/epikairotita/world/1002321-toyrkia-stoys-dromoys-me-14-vathmoys-kelsioy-oi-katoikoi-meta-ton-seismo-ton-5-7-richter.html",
-          "domain": "madata.gr"
-        }
-      ],
-      "id": 64
+      "id": 75
     },
     {
       "title": "Sudan: War Causes Food Crisis",
@@ -1971,7 +2269,7 @@
           "domain": "afriquesenlutte.org"
         }
       ],
-      "id": 65
+      "id": 76
     },
     {
       "title": "Earthquake at Ferrari: a MotoGP bigwig, the favorite to replace Vasseur",
@@ -1999,7 +2297,7 @@
           "domain": "lasexta.com"
         }
       ],
-      "id": 66
+      "id": 77
     },
     {
       "title": "At least five injured after 5.7-magnitude earthquake in Turkey",
@@ -2027,63 +2325,7 @@
           "domain": "rpp.pe"
         }
       ],
-      "id": 67
-    },
-    {
-      "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
-      "category": "Sanctions",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Latin America",
-      "place": "Venezuela",
-      "lat": 6.4,
-      "lng": -68.8,
-      "desc": "1 recent report on sanctions coverage originating from Venezuela.",
-      "markets": [
-        "FX",
-        "Commodities",
-        "Banks"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T17:45:11.219Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "The EU approves its twenty-second package of sanctions against Russia, with restrictions on sports and cryptocurrencies",
-          "url": "https://confirmado.com.ve/la-ue-aprueba-su-vigesimo-segundo-paquete-de-sanciones-a-rusia-con-restricciones-al-deporte-y-las-criptomonedas/",
-          "domain": "confirmado.com.ve"
-        }
-      ],
-      "id": 68
-    },
-    {
-      "title": "Banco de la República raises interest rates to 12.50%: What does this mean for those with Term Deposit Certificates (CDTs)?",
-      "category": "Monetary Policy",
-      "severity": "Low",
-      "date": "2026-12-19",
-      "region": "Latin America",
-      "place": "Colombia",
-      "lat": 6.155634918610405,
-      "lng": -72.74436508138959,
-      "desc": "1 recent report on monetary policy coverage originating from Colombia.",
-      "markets": [
-        "Bonds",
-        "FX",
-        "Equities"
-      ],
-      "count": 1,
-      "fetchedAt": "2026-12-20T17:45:11.219Z",
-      "translated": true,
-      "lang": "Spanish",
-      "sources": [
-        {
-          "title": "Banco de la República raises interest rates to 12.50%: What does this mean for those with Term Deposit Certificates (CDTs)?",
-          "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626",
-          "domain": "portafolio.co"
-        }
-      ],
-      "id": 69
+      "id": 78
     }
   ]
 }
